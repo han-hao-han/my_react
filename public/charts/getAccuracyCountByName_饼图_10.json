@@ -1,0 +1,45 @@
+{
+    "series": [
+        {
+            "label": "/",
+            "value": 381
+        },
+        {
+            "label": "二等",
+            "value": 88
+        },
+        {
+            "label": "0.05级",
+            "value": 82
+        },
+        {
+            "label": "0.01级",
+            "value": 78
+        },
+        {
+            "label": "0.1级",
+            "value": 73
+        },
+        {
+            "label": "一等",
+            "value": 58
+        },
+        {
+            "label": "",
+            "value": 43
+        },
+        {
+            "label": "A级",
+            "value": 43
+        },
+        {
+            "label": "1级",
+            "value": 38
+        },
+        {
+            "label": "0.2℃",
+            "value": 36
+        }
+    ],
+    "name": "准确度等级分布统计图"
+}

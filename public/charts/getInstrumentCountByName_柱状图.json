@@ -1,0 +1,6709 @@
+{
+    "series": [
+        {
+            "label": "/",
+            "value": 381
+        },
+        {
+            "label": "二等",
+            "value": 88
+        },
+        {
+            "label": "温度均匀度≤0.01℃，温度波动度≤±0.01℃",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：0.3级",
+            "value": 31
+        },
+        {
+            "label": "U=0.01mm,k=2",
+            "value": 7
+        },
+        {
+            "label": "MPE = ±10%",
+            "value": 4
+        },
+        {
+            "label": "Urel=13%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "符合二级相对示值误差要求",
+            "value": 1
+        },
+        {
+            "label": "(0.001～99999)ms ≤±0.2ms",
+            "value": 1
+        },
+        {
+            "label": "流出系数平均值的扩展不确定度：Ur=0.15%(k=2)，喷嘴喉径(d)：47.1005 mm",
+            "value": 1
+        },
+        {
+            "label": "范围:380nm~780nm 平均光谱辐亮度分别约为:95%、85%、75%、65%",
+            "value": 1
+        },
+        {
+            "label": "0.2℃",
+            "value": 36
+        },
+        {
+            "label": "U=0.02mm（k=2）",
+            "value": 2
+        },
+        {
+            "label": "U=0.4mm(k=2)",
+            "value": 12
+        },
+        {
+            "label": "Urel=1.2%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.3%，k=2",
+            "value": 4
+        },
+        {
+            "label": "电源稳定度优于1×10-4/分钟",
+            "value": 1
+        },
+        {
+            "label": "U=（0.020+0.07L）μm（k=2），L-m",
+            "value": 1
+        },
+        {
+            "label": "（R1～R6.5)mm",
+            "value": 1
+        },
+        {
+            "label": "扩展不确定度U=0.02mm（k=2）",
+            "value": 9
+        },
+        {
+            "label": "0.05级",
+            "value": 82
+        },
+        {
+            "label": "发射率0.9991±0.0025均匀性0.1℃稳定性0.1℃/10min",
+            "value": 1
+        },
+        {
+            "label": "U=0.01mm(k=2)",
+            "value": 22
+        },
+        {
+            "label": "",
+            "value": 43
+        },
+        {
+            "label": "1000 kg秤量点：1.1、重复性：U=7 g（k=2）；1.2、偏载误差：U=10 g（k=2）；1.3、局部示值误差：U=10 g（k=2）。2000 kg秤量点：2.1重复性：U=12 g（k=2）；2.2偏载误差：U=15 g（k=2）；2.3局部示值误差：U=16 g（k=2）。",
+            "value": 1
+        },
+        {
+            "label": "0.02mm",
+            "value": 3
+        },
+        {
+            "label": "管电压：Urel= 2.0%（k= 2）",
+            "value": 1
+        },
+        {
+            "label": "MPE:±10%",
+            "value": 16
+        },
+        {
+            "label": "铂电阻MPE:±0.10℃；热电偶MPE:±0.4%t；湿度MPE:±1.0%RH.",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.03mm",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±0.1℃；\nMPE: ±0.5%RH",
+            "value": 1
+        },
+        {
+            "label": "0.5级",
+            "value": 26
+        },
+        {
+            "label": "最大允许误差：±0.05 mm",
+            "value": 2
+        },
+        {
+            "label": "准确度等级:3级",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度:U=0.004μm, k=2",
+            "value": 3
+        },
+        {
+            "label": "准确度等级：",
+            "value": 4
+        },
+        {
+            "label": "MPE：±0.4kPa",
+            "value": 1
+        },
+        {
+            "label": "A级",
+            "value": 43
+        },
+        {
+            "label": "最大允许误差±0.2℃",
+            "value": 26
+        },
+        {
+            "label": "测量不确定度：温度U=0.2℃，k=2；湿度U=2%，k=2",
+            "value": 2
+        },
+        {
+            "label": "MPE：±1.5%",
+            "value": 2
+        },
+        {
+            "label": "MPE：±（0.5m/s+0.02×v）（v为标准风速）",
+            "value": 1
+        },
+        {
+            "label": "0.4级",
+            "value": 7
+        },
+        {
+            "label": "U=（0.4~1.2）℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "Ⅰ级",
+            "value": 8
+        },
+        {
+            "label": "3等",
+            "value": 25
+        },
+        {
+            "label": " 级",
+            "value": 1
+        },
+        {
+            "label": "露点MPE:±0.1℃",
+            "value": 1
+        },
+        {
+            "label": "U=0.68dB(k=2)",
+            "value": 2
+        },
+        {
+            "label": "U=0.2dB,k=2",
+            "value": 1
+        },
+        {
+            "label": "10Hz～46GHz 5×E-8",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：频率±1.0%；，振动位移±1.5%",
+            "value": 1
+        },
+        {
+            "label": "电压、电流Urel=0.05%;k=2功率：Urel=0.1%；k=2功率因数：Urel=0.05%；k=2",
+            "value": 3
+        },
+        {
+            "label": "MPE: ±(0.005～0.016)mm",
+            "value": 3
+        },
+        {
+            "label": "MPE:±2%",
+            "value": 6
+        },
+        {
+            "label": "U=0.020，k=2（4.0＜D≤5.0）",
+            "value": 3
+        },
+        {
+            "label": "0.2级",
+            "value": 31
+        },
+        {
+            "label": "准确度等级：0.1级",
+            "value": 19
+        },
+        {
+            "label": "分度值：10g",
+            "value": 1
+        },
+        {
+            "label": "U=0.80dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "内部RTC时钟精度：±3ppm；时刻显示日差",
+            "value": 2
+        },
+        {
+            "label": "U=(5～2)%, k=2",
+            "value": 2
+        },
+        {
+            "label": "U=0.8dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "折射率:U=5×10-5,k=3;平均色散:U=7×10-5,k=3",
+            "value": 2
+        },
+        {
+            "label": "0.01级",
+            "value": 78
+        },
+        {
+            "label": "E2等级",
+            "value": 15
+        },
+        {
+            "label": "0.1级",
+            "value": 73
+        },
+        {
+            "label": "U=0.03mm+0.01H/100　　(k=2) (H:厚度值，单位mm)",
+            "value": 2
+        },
+        {
+            "label": "Urel=8.2%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=(0.03~0.3)℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "一级",
+            "value": 33
+        },
+        {
+            "label": "流出系数平均值的扩展不确定度：Ur=0.15%(k=2)，",
+            "value": 5
+        },
+        {
+            "label": "2.5级",
+            "value": 6
+        },
+        {
+            "label": "U（Y）=1.1，  k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.2nm(k=2)",
+            "value": 3
+        },
+        {
+            "label": "7/50 MPE:±1.0μm \n15/100、15/50 MPE:±2.0μm\n30/100、30/50 MPE:±4.0μm\n60/100 MPE:±8.0μm",
+            "value": 5
+        },
+        {
+            "label": "均匀度：0.01℃，波动度±0.01℃，分辨率：0.001℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.8%，k=2",
+            "value": 2
+        },
+        {
+            "label": "U=（0.6~0.8）℃(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.5s",
+            "value": 1
+        },
+        {
+            "label": "U=0.010，k=2",
+            "value": 3
+        },
+        {
+            "label": "Urel=5.9%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "Ur=0.0001mg；k=2；Ue=0.0009mg，k=2；Us=0.0012mg，k=2.",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.04mm",
+            "value": 6
+        },
+        {
+            "label": "温度MPE：±0.05℃，压力MPE：±1kPa",
+            "value": 2
+        },
+        {
+            "label": "(0～50)℃:MPE:±0.1℃;(30～90)%RH:MPE:±5%RH",
+            "value": 2
+        },
+        {
+            "label": "温度U=0.2℃，k=2； 湿度U=1.4%RH,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.007mm",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1.0dB",
+            "value": 7
+        },
+        {
+            "label": "1.5级",
+            "value": 7
+        },
+        {
+            "label": "",
+            "value": 6
+        },
+        {
+            "label": "0.02级",
+            "value": 30
+        },
+        {
+            "label": "MPE: ±1.0%",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.02%FS",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.5%，k=2",
+            "value": 10
+        },
+        {
+            "label": "U=0.05℃,k=2",
+            "value": 4
+        },
+        {
+            "label": "量程:(-0.095~14)MPa",
+            "value": 1
+        },
+        {
+            "label": "1级",
+            "value": 38
+        },
+        {
+            "label": "5级",
+            "value": 26
+        },
+        {
+            "label": "准确度等级：I级",
+            "value": 2
+        },
+        {
+            "label": "U=（0.07~0.10）℃,k=2",
+            "value": 2
+        },
+        {
+            "label": "U=2.0%，k=2",
+            "value": 2
+        },
+        {
+            "label": "一等",
+            "value": 58
+        },
+        {
+            "label": "最大允许误差：频率 ±1.0%，振动位移 ±1.5%",
+            "value": 1
+        },
+        {
+            "label": "电压、电流Urel=0.05%;k=2 功率：Urel=0.1%；k=2 功率因数：Urel=0.05%；k=2",
+            "value": 1
+        },
+        {
+            "label": "加热管内径约40mm，最高均匀温场中心与炉子几何中心沿轴线上偏离不大于10mm。在均匀温场长度不小于30mm，轴向最大温度≤0.5，半径为14mm范围内，同一截面温差≤0.25℃。",
+            "value": 1
+        },
+        {
+            "label": "皮托管系数k=0.81～0.86",
+            "value": 1
+        },
+        {
+            "label": "±0.35mm",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.16%，k=2",
+            "value": 4
+        },
+        {
+            "label": "二等标准",
+            "value": 12
+        },
+        {
+            "label": "U=0.5μm+2.0×10-6L（k=2）",
+            "value": 4
+        },
+        {
+            "label": "Urel=20%，k=2",
+            "value": 2
+        },
+        {
+            "label": "U=0.003mA，k=2",
+            "value": 1
+        },
+        {
+            "label": "标准级",
+            "value": 4
+        },
+        {
+            "label": "流出系数平均值的扩展不确定度：Ur=0.15%(k=2)",
+            "value": 24
+        },
+        {
+            "label": "U=1.8mK ,k=2",
+            "value": 1
+        },
+        {
+            "label": "钢筋测量MPE：±0.3mm；楼板厚度测量MPE：±0.3mm",
+            "value": 1
+        },
+        {
+            "label": "测试",
+            "value": 3
+        },
+        {
+            "label": "MPE:±2hPa",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.5s/d",
+            "value": 5
+        },
+        {
+            "label": "WS1级/U=0.2dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.5dB(k=2)",
+            "value": 4
+        },
+        {
+            "label": "4等",
+            "value": 4
+        },
+        {
+            "label": "扩展不确定度U=0.02g，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.05%",
+            "value": 3
+        },
+        {
+            "label": "MPE:±0.03mm",
+            "value": 3
+        },
+        {
+            "label": "相对扩展不确定度：Urel=2.0%，k=2",
+            "value": 1
+        },
+        {
+            "label": "压力U=0.1hPa,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.05mm",
+            "value": 4
+        },
+        {
+            "label": "最大允许误差:±2%RH",
+            "value": 1
+        },
+        {
+            "label": "分辨率：1%",
+            "value": 1
+        },
+        {
+            "label": "1pF～1μF ±0.05%",
+            "value": 1
+        },
+        {
+            "label": "自由场灵敏度：U=（0.7~0.9）dB,k=2",
+            "value": 2
+        },
+        {
+            "label": "（-30～50）℃",
+            "value": 6
+        },
+        {
+            "label": "F1等级",
+            "value": 11
+        },
+        {
+            "label": "MPE：±15mL",
+            "value": 1
+        },
+        {
+            "label": "U=0.2%（k=2）",
+            "value": 2
+        },
+        {
+            "label": "电压：U=0.2V,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.1℃；k=2",
+            "value": 1
+        },
+        {
+            "label": "频率：Urel=0.01%，(k=2)；电压：Urel=0.2%（k=2）；",
+            "value": 3
+        },
+        {
+            "label": "最大允许误差：\n电压±0.02%；\n电流±0.02%；\n电阻±0.02%；\n频率±1×10&minus;5",
+            "value": 1
+        },
+        {
+            "label": "U=0.3℃，k=2",
+            "value": 6
+        },
+        {
+            "label": "MPE:±3%",
+            "value": 3
+        },
+        {
+            "label": "MPE:±0.5%",
+            "value": 3
+        },
+        {
+            "label": "U=0.003mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.11%(k=2)",
+            "value": 6
+        },
+        {
+            "label": "Urel=7.6%～0.2%，k=2",
+            "value": 1
+        },
+        {
+            "label": "(0.1～10)Ω 0.02级",
+            "value": 3
+        },
+        {
+            "label": "MPE:±2′",
+            "value": 3
+        },
+        {
+            "label": "MPE= ±3cm",
+            "value": 1
+        },
+        {
+            "label": "MPE：±(5～16)μm",
+            "value": 2
+        },
+        {
+            "label": "U=1.5%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.16kV(k=2)",
+            "value": 1
+        },
+        {
+            "label": "直线度MPE: 3.0μm",
+            "value": 2
+        },
+        {
+            "label": "U=0.5μm, k=3",
+            "value": 3
+        },
+        {
+            "label": "（300～1100)℃ 二等",
+            "value": 1
+        },
+        {
+            "label": "U=0.09dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "（0～100）W",
+            "value": 1
+        },
+        {
+            "label": "频率: MPE:±0.1%",
+            "value": 2
+        },
+        {
+            "label": "5m",
+            "value": 1
+        },
+        {
+            "label": "0.5级，U=0.1N",
+            "value": 1
+        },
+        {
+            "label": "U= 0.5\" ;k=2",
+            "value": 2
+        },
+        {
+            "label": "U=（0.3~0.5）℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±10℃",
+            "value": 1
+        },
+        {
+            "label": "U=0.003mA k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.0015℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "(50～600)mm 1级",
+            "value": 1
+        },
+        {
+            "label": "Urel=0..1%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "检出限扩展不确定度Urel=50%,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.005mm（k=2）",
+            "value": 4
+        },
+        {
+            "label": "10级",
+            "value": 3
+        },
+        {
+            "label": "MPE：±0.07%",
+            "value": 1
+        },
+        {
+            "label": "铂电阻:U=0.20℃,k=2;热电偶:U=1.0℃,k=2;湿度:U=1.4%RH,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=10%~13%，k=2",
+            "value": 1
+        },
+        {
+            "label": "扩展不确定度U=0.02mg，k=2",
+            "value": 1
+        },
+        {
+            "label": "DCV:Urel=0.01%(k=2),DCI:Urel=0.03%(k=2)",
+            "value": 5
+        },
+        {
+            "label": "MPE：±0.04mm",
+            "value": 1
+        },
+        {
+            "label": "灵敏度频率响应：±5%",
+            "value": 17
+        },
+        {
+            "label": "MPE：±0.2℃",
+            "value": 3
+        },
+        {
+            "label": "MPE: ±0.05mm",
+            "value": 2
+        },
+        {
+            "label": "MPE:±0.75mmHg",
+            "value": 1
+        },
+        {
+            "label": "功率 Urel=2%， k=2；电流： Urel=1.0%， k=2.",
+            "value": 1
+        },
+        {
+            "label": "频率范围：30MHz-18GHz；符合CISPR 16-1-4和ANSI C63.4中关于场地电压驻波比（SVSWR）的测试流程和要求，可支持1 GHz – 18 GHz范围内的场地电压驻波比（SVSWR）测试；",
+            "value": 1
+        },
+        {
+            "label": "二级",
+            "value": 3
+        },
+        {
+            "label": "2等",
+            "value": 20
+        },
+        {
+            "label": "Urel=3.0%； k=2",
+            "value": 4
+        },
+        {
+            "label": "0.05%",
+            "value": 2
+        },
+        {
+            "label": "1.0级",
+            "value": 19
+        },
+        {
+            "label": "准确度等级：",
+            "value": 8
+        },
+        {
+            "label": "截止波长：U=17nm，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2℃/MPE:±0.2℃",
+            "value": 4
+        },
+        {
+            "label": "U=1℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.3%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "流量最大允许误差：±5%；质量浓度最大允许误差：±10%",
+            "value": 2
+        },
+        {
+            "label": "U=(0.7~0.9)dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE=±1%",
+            "value": 3
+        },
+        {
+            "label": "直流电压：U=0.0020V，k=2 ；直流电流：U=0.0020A,k=2",
+            "value": 1
+        },
+        {
+            "label": "均匀性（0.001~0.004）℃，波动度（0.003~0.006）℃/10min",
+            "value": 1
+        },
+        {
+            "label": "NSA<±4dB,SVSWR<6dB",
+            "value": 2
+        },
+        {
+            "label": "MPE：±2′",
+            "value": 2
+        },
+        {
+            "label": "电压U=0.02V,k=2;电流U=0.0010mA~0.004A.k=2;功率U=0.005W~0.0010kW，k=2;功率因数U=0.001，k=2;频率U=0.002Hz，k=2",
+            "value": 1
+        },
+        {
+            "label": "0.03级",
+            "value": 10
+        },
+        {
+            "label": "U=0.6dB",
+            "value": 1
+        },
+        {
+            "label": "U=0.010，k=2（D≤2.0）；U=0.015，k=2（2.0＜D≤4.0）",
+            "value": 4
+        },
+        {
+            "label": "Ｕ=1.5 dB（k=3）/Ｕ=1.5 dB（k=3）",
+            "value": 1
+        },
+        {
+            "label": "加热管内径约40mm，最高均匀温场中心与炉子几何中心沿轴线上偏离不大于10mm。在均匀温场长度不小于30mm，轴向最大温度≤0.5，半径为14mm范围内，同一截面温差≤0.25℃",
+            "value": 4
+        },
+        {
+            "label": "1000mm",
+            "value": 1
+        },
+        {
+            "label": "U=10″, k=2",
+            "value": 1
+        },
+        {
+            "label": "DCV：U=0.001V，k=2  DCI：U=0.002mA，k=2",
+            "value": 1
+        },
+        {
+            "label": "B级",
+            "value": 3
+        },
+        {
+            "label": "0.1 级",
+            "value": 2
+        },
+        {
+            "label": "圆度U=0.03μm，k=2; 直径U=0.2μm，k=2",
+            "value": 1
+        },
+        {
+            "label": "扩展不确定度U=0.015mg,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.07 mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.02 mA　　(k=2)",
+            "value": 9
+        },
+        {
+            "label": "热电偶U=1.5℃，k=2；铂电阻U=0.2℃，k=2；湿度传感器U=2.0%RH，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.02kPa",
+            "value": 1
+        },
+        {
+            "label": "心率MPE:±1%，,幅值MPE:±2%",
+            "value": 1
+        },
+        {
+            "label": "Urel=3%（k=2）",
+            "value": 4
+        },
+        {
+            "label": "U=(1.0～1.3)dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2×10-7",
+            "value": 24
+        },
+        {
+            "label": "角度：U=5'，k=2力值：U=0.5%，k=2",
+            "value": 1
+        },
+        {
+            "label": "II级",
+            "value": 3
+        },
+        {
+            "label": "U=0.5dB（k=2）",
+            "value": 1
+        },
+        {
+            "label": "0.001Ω 0.01Ω 0.01级",
+            "value": 1
+        },
+        {
+            "label": "U=0.01℃，k=2",
+            "value": 3
+        },
+        {
+            "label": "1、频率响应（Hz）：(6.3～20)K",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1%",
+            "value": 6
+        },
+        {
+            "label": "电压U=0.01V~0.008V，k=2;电流U=0.001A~0.006A，k=2",
+            "value": 1
+        },
+        {
+            "label": "发射率＞0.998；均匀性0.1℃；稳定性0.1℃/10min",
+            "value": 1
+        },
+        {
+            "label": "转速MPE:±0.8%",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2℃,±3%RH",
+            "value": 7
+        },
+        {
+            "label": "MPE:± 0.5s/d",
+            "value": 3
+        },
+        {
+            "label": "U=0.09dB(k=2)",
+            "value": 6
+        },
+        {
+            "label": "MPE：±5%",
+            "value": 3
+        },
+        {
+            "label": "MPE:0.003mm",
+            "value": 1
+        },
+        {
+            "label": "自由场灵敏度：Urel=(0.7~0.9)dB,k=2",
+            "value": 2
+        },
+        {
+            "label": "（-10～550)℃ （0.020～0.060)℃",
+            "value": 2
+        },
+        {
+            "label": "级",
+            "value": 10
+        },
+        {
+            "label": "Urel=0.2%",
+            "value": 1
+        },
+        {
+            "label": "MPE：±16μm",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.1%　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "平面度MPE:0.1μm; 平行度MPE:0.6μm",
+            "value": 2
+        },
+        {
+            "label": "1GHz-6GHz",
+            "value": 1
+        },
+        {
+            "label": "级",
+            "value": 9
+        },
+        {
+            "label": "准确度等级0.075级",
+            "value": 16
+        },
+        {
+            "label": "Urel=1.0%,  k=2",
+            "value": 1
+        },
+        {
+            "label": "测试精度±3%，分辨率0.001m/s",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.0%　　(k=2)",
+            "value": 4
+        },
+        {
+            "label": "雾度：U（Hd）=0.50，k=2；透射比：U（τ）=0.008，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.5g(k=2)",
+            "value": 5
+        },
+        {
+            "label": "\"解析温度范围：（35~425）℃  精度：1℃脱附时间：1min~999.9min  精度：0.1min\"",
+            "value": 1
+        },
+        {
+            "label": "2级",
+            "value": 8
+        },
+        {
+            "label": "U=0.005mm(k=2)",
+            "value": 7
+        },
+        {
+            "label": "0.005%",
+            "value": 9
+        },
+        {
+            "label": "U=0.43″（k=2）",
+            "value": 1
+        },
+        {
+            "label": "0.3级",
+            "value": 18
+        },
+        {
+            "label": "电压：U=0.1V,k=2；电流：U=0.01A,k=2",
+            "value": 2
+        },
+        {
+            "label": "U=(1.0～1.5)dB(k=2)",
+            "value": 2
+        },
+        {
+            "label": "pH:Urel=0.4%(k=2);电导率：Urel=0.5%（k=2）;温度:Urel=0.5%(k=2);压力：Urel=0.5%（k=2）；流量：Urel=0.6%(k=2)。",
+            "value": 1
+        },
+        {
+            "label": "\"温度波动度：MPE：±0.1℃，相对湿度波动度：MPE：±0.5%；\"",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：≤0.01*R",
+            "value": 1
+        },
+        {
+            "label": "扩展不确定度U=0.002mg,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：电压±1%；频率±0.5%",
+            "value": 1
+        },
+        {
+            "label": "（500～2500）g",
+            "value": 1
+        },
+        {
+            "label": "电压:：Urel=0.2% (k=2); 频率: Urel=0.01% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "±1% FS",
+            "value": 2
+        },
+        {
+            "label": "(1100 ～1500)℃ 二等",
+            "value": 1
+        },
+        {
+            "label": "E1等级",
+            "value": 9
+        },
+        {
+            "label": "MPE：±10μm",
+            "value": 2
+        },
+        {
+            "label": "0.1Ω 0.01级",
+            "value": 1
+        },
+        {
+            "label": "MPE = ±20%",
+            "value": 5
+        },
+        {
+            "label": "U=0.1ms～0.01s(k=2)",
+            "value": 1
+        },
+        {
+            "label": "相对扩展不确定度：Urel=0.1%（k=2）",
+            "value": 5
+        },
+        {
+            "label": "U=0.1mm,k=2",
+            "value": 5
+        },
+        {
+            "label": "误差值：±[读值0.05%+0.5]℃，分辨力0.1℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=8.0%,k=2",
+            "value": 1
+        },
+        {
+            "label": "(50～300)℃ 温差0.01℃",
+            "value": 1
+        },
+        {
+            "label": "L605-524-AAABYM U=0.4,k=2;L605-521-AAADZJ U=0.20,k=2;L605-520-AAADJU U=0.16,k=2;L605-528-AAABSY U=0.10,k=2;L605-529-AAAARL U=0.02,k=2",
+            "value": 1
+        },
+        {
+            "label": "符合有功1级",
+            "value": 6
+        },
+        {
+            "label": "Urel=7.6%，k=2",
+            "value": 1
+        },
+        {
+            "label": "0.005级",
+            "value": 14
+        },
+        {
+            "label": "MPE=±0.05%",
+            "value": 1
+        },
+        {
+            "label": "DC:0.5级;AC:1.0级",
+            "value": 2
+        },
+        {
+            "label": "U=4um(k=2)",
+            "value": 1
+        },
+        {
+            "label": "轴向600mm最大温差≤20℃",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.005mm",
+            "value": 4
+        },
+        {
+            "label": "(1～5)kg",
+            "value": 1
+        },
+        {
+            "label": "MPE:±8%",
+            "value": 1
+        },
+        {
+            "label": "（R7～R14.5)mm",
+            "value": 1
+        },
+        {
+            "label": "激光器最大输出能量15J,输出能量不稳定度：±1.4%",
+            "value": 1
+        },
+        {
+            "label": "额定功率4kW，频率：50Hz，转速：1435r/min",
+            "value": 1
+        },
+        {
+            "label": "U=1.8dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±10%",
+            "value": 8
+        },
+        {
+            "label": "U=0.040℃（k=2）",
+            "value": 2
+        },
+        {
+            "label": "圆度U=0.03μm，k=2  直径U=0.2μm，k=2",
+            "value": 1
+        },
+        {
+            "label": "雾度：U（Hd）=0.55，k=2；透射比：U（τ）=0.010，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.25%/MPE:±0.25%",
+            "value": 1
+        },
+        {
+            "label": "U=0.2μm, k=2",
+            "value": 5
+        },
+        {
+            "label": "模拟量0~5V，0~10V和4~20mA输出。",
+            "value": 1
+        },
+        {
+            "label": "U=0.01°   k=2",
+            "value": 1
+        },
+        {
+            "label": "(100～150)℃ 0.1 ℃",
+            "value": 1
+        },
+        {
+            "label": "(0～222)Ω 0.1级",
+            "value": 1
+        },
+        {
+            "label": "温压记录器：压力MPE:±1.0kPa；温度MPE:±0.05℃",
+            "value": 1
+        },
+        {
+            "label": "烟气水分≤5.0%时：绝对误差不超过±1.0%； 烟气水分＞5.0%时，相对误差不超过±20%",
+            "value": 1
+        },
+        {
+            "label": "扩展不确定度U=2mg,k=2",
+            "value": 1
+        },
+        {
+            "label": "温度波动度MPE:±0.2℃,湿度波动度MPE:±0.8%RH",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.02mm",
+            "value": 2
+        },
+        {
+            "label": "MPE：±1%",
+            "value": 10
+        },
+        {
+            "label": "MPE：电压±2%;心率：±1%；血氧±3%@（35%~74%），±2%@（75%~100%）；脉率：±1%；血压±0.1kPa",
+            "value": 1
+        },
+        {
+            "label": "U=1.0g(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE：±25%或±40Bq/m3",
+            "value": 1
+        },
+        {
+            "label": "7/50 MPE:±1.0μm \n15/50 MPE:±2.0μm\n30/50 MPE:±4.0μm",
+            "value": 2
+        },
+        {
+            "label": "MPE:±2μm",
+            "value": 1
+        },
+        {
+            "label": "U=(0.20+1.5L)μm  k=3， L-m",
+            "value": 2
+        },
+        {
+            "label": "MPE：±0.01mm",
+            "value": 3
+        },
+        {
+            "label": "U=1.4Ω(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE：±20mL;重复性：±5mL",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.03mm",
+            "value": 2
+        },
+        {
+            "label": "Urel=3.2%,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=（0.3~1.6）℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.5℃",
+            "value": 8
+        },
+        {
+            "label": "模拟量0~5V,0~10V和4~20mA输出。",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±(0.5μm+5×10 -6L)",
+            "value": 1
+        },
+        {
+            "label": "直流电压：Urel=0.003%，k=2 ；直流电流：Urel=0.05%,k=2",
+            "value": 1
+        },
+        {
+            "label": "=0.02ml（=2）",
+            "value": 1
+        },
+        {
+            "label": "阻抗Urel=0.3%,k=2;功率因数Urel=1.0%,k=2",
+            "value": 4
+        },
+        {
+            "label": "(0～50)℃ (50～100)℃ 20℃时温度均匀度＜0.01℃",
+            "value": 1
+        },
+        {
+            "label": "级电子天平合格",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.0%～0.03%，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:1μm",
+            "value": 2
+        },
+        {
+            "label": "扩展不确定度：Urel=0.05%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "（0～0.16）MPa",
+            "value": 1
+        },
+        {
+            "label": "失真度：1%",
+            "value": 1
+        },
+        {
+            "label": "U=0.004℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "(800～1064)hpa 2.0hpa",
+            "value": 1
+        },
+        {
+            "label": "\"探测效率：α≥75%；β≥50%\"",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±(0.5%A+0.02) dB",
+            "value": 1
+        },
+        {
+            "label": "U=1.0nm，k=2",
+            "value": 2
+        },
+        {
+            "label": "MPE：±0.1ms/cm；±0.02pH；±0.67kPa；±0.1℃",
+            "value": 1
+        },
+        {
+            "label": "MPE: 3μm",
+            "value": 1
+        },
+        {
+            "label": "MPE:±5%",
+            "value": 6
+        },
+        {
+            "label": "扩展不确定度U=0.4mg，k=2",
+            "value": 1
+        },
+        {
+            "label": "±0.005%（MPE)",
+            "value": 1
+        },
+        {
+            "label": "流量：Urel=5%　　(k=2);\n压力：Urel=0.15%FS　　(k=2)",
+            "value": 3
+        },
+        {
+            "label": "湿度误差：±1.5%RH",
+            "value": 1
+        },
+        {
+            "label": "MPE：电压±2%;心率：±1%；血氧±3%（35%~74%），±2%@（75%~100%）；脉率：±1%；血压±0.1kPa",
+            "value": 1
+        },
+        {
+            "label": "\"5μSv/h~3Sv/h能量相应:±25%\"",
+            "value": 7
+        },
+        {
+            "label": "准确度等级：II级",
+            "value": 1
+        },
+        {
+            "label": "U=（0.005~0.009）℃,k=2",
+            "value": 2
+        },
+        {
+            "label": "U=0.2℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.04mm",
+            "value": 3
+        },
+        {
+            "label": "Urel=6.0% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "Urel=10%,k=2",
+            "value": 1
+        },
+        {
+            "label": "温度均匀度≤0.01℃；温度波动度优于±0.01℃",
+            "value": 1
+        },
+        {
+            "label": "输出功率不稳定度±1.3%",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.005 mm　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "光源功率稳定度:±0.02dB/15min",
+            "value": 1
+        },
+        {
+            "label": "稳定度: MPE:±0.02dB; 电压: Urel=0.1%(k=2); 频率: MPE:±0.05%",
+            "value": 1
+        },
+        {
+            "label": "DCVMPE ±（0.0060%*读数+0.0010%*量程）;DCAMPE±（0.150%*读数+0.020%*量程） ACVMPE±（0.08%*读数+0.05%*量程）（10Hz～20kHz）;ACAMPE±（0.15%*读数+0.10%*量程)（10Hz～5kHz）;频率MPE±0.01%*读数;电阻MPE±（0.800%*读数+0.010%*量程）",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.016mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.1dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "振动台爆震频率测量不确定度：U=0.001Hz，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE=±(1.0μm+5×10-6-L)；k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=8%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPEs:1.0μm",
+            "value": 1
+        },
+        {
+            "label": "一等标准",
+            "value": 7
+        },
+        {
+            "label": "频率准确度：5×10-11",
+            "value": 1
+        },
+        {
+            "label": "U=0.002mm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.7μm+1.1×10-5L, k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.8μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel= 2.0%（k= 2）",
+            "value": 1
+        },
+        {
+            "label": "转速测量范围：8~200000rpm；精度：5×10-6；距离：5~200cm频率测量范围：1Hz-10MHz；精度：1×10-6",
+            "value": 1
+        },
+        {
+            "label": "(0.1～2000)s ±0.1s",
+            "value": 1
+        },
+        {
+            "label": "1、500 kg秤量点：1.1、重复性扩展不确定度：U=0.5 g（k=2）；1.2、局部示值误差扩展不确定度：U=0.7 g（k=2）。2、1000 kg秤量点2.1重复性扩展不确定度：U=0.8 g（k=2）；2.2局部示值误差扩展不确定度：U=0.11g（k=2）。",
+            "value": 1
+        },
+        {
+            "label": "电压MPE:±(0.1%读数+10μV),时间MPE:±2.5×10-7,带宽MPE:±5%,上升时间MPE:±2%",
+            "value": 1
+        },
+        {
+            "label": "U=(1.0～1.1)dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "电阻率：出水口I:36.31MΩ；出水口III:27.20MΩ",
+            "value": 1
+        },
+        {
+            "label": "0.4μV",
+            "value": 1
+        },
+        {
+            "label": "温度MPE：±（0.15℃+0.002|t|） 湿度MPE：±2.0%RH",
+            "value": 1
+        },
+        {
+            "label": "测试精度：5.8-9%，校正精度：2.5%",
+            "value": 1
+        },
+        {
+            "label": "MPE: 6μm",
+            "value": 3
+        },
+        {
+            "label": "准确度:5×10-5",
+            "value": 1
+        },
+        {
+            "label": "U=0.30dB(k=2)",
+            "value": 3
+        },
+        {
+            "label": "实际分度值为0.01g",
+            "value": 1
+        },
+        {
+            "label": "(0.5～2.5)kg",
+            "value": 1
+        },
+        {
+            "label": "U=0.3 ,k=2",
+            "value": 1
+        },
+        {
+            "label": "Ⅲ级",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.5mL",
+            "value": 1
+        },
+        {
+            "label": "直线度MPE: 4.0μm",
+            "value": 1
+        },
+        {
+            "label": "U=0.8nm ，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel= 3.0%（k = 2）",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：0.0006级",
+            "value": 2
+        },
+        {
+            "label": "热电偶：U=0.20℃（k=2）热电阻：U=0.05℃（k=2）",
+            "value": 2
+        },
+        {
+            "label": "15MHz",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.6μm",
+            "value": 1
+        },
+        {
+            "label": "MPE: 1.6″",
+            "value": 1
+        },
+        {
+            "label": "温度均匀度≤0.01℃，温度波动度优于±0.01℃",
+            "value": 2
+        },
+        {
+            "label": "MPE:±0.625L/min",
+            "value": 1
+        },
+        {
+            "label": "最大电流2000A峰值",
+            "value": 1
+        },
+        {
+            "label": "U=5%（k=2）/U=5%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "WS2级/U=0.5dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "传导抗扰度可达30Vrms,大电流注入最高500mA",
+            "value": 1
+        },
+        {
+            "label": "U=1.0dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：1级",
+            "value": 8
+        },
+        {
+            "label": "MPE：±10%/MPE：±10%",
+            "value": 2
+        },
+        {
+            "label": "精度:0.001mm",
+            "value": 1
+        },
+        {
+            "label": "稳定度: MPE:±0.02dB; 电压: Urel=0.1% (k=2); 频率: MPE: ±0.05%",
+            "value": 1
+        },
+        {
+            "label": "DC:10mV～1000kV  8位半",
+            "value": 1
+        },
+        {
+            "label": "MPE：±3μm",
+            "value": 2
+        },
+        {
+            "label": "检测压力：（1-5）MPa，检定口径：DN(15-600)mm",
+            "value": 1
+        },
+        {
+            "label": "测量误差：±20ms",
+            "value": 1
+        },
+        {
+            "label": "厚5mm、10mm、15mm仿骨材料",
+            "value": 1
+        },
+        {
+            "label": "分辨力0.01s",
+            "value": 4
+        },
+        {
+            "label": "扭矩MPE:±0.1%",
+            "value": 6
+        },
+        {
+            "label": "MPE: ±0.20mm",
+            "value": 2
+        },
+        {
+            "label": "测量不确定度:U=0.02μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.03mm+0.01H/100　　(k=2)",
+            "value": 2
+        },
+        {
+            "label": "温度波动度不确定度U=0.004℃(k=2)；均匀度不确定度U=0.005℃(k=2)。",
+            "value": 1
+        },
+        {
+            "label": "准确度等级0.1级",
+            "value": 10
+        },
+        {
+            "label": "U=1.37 mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "\"温度：MPE：±0.1℃；相对湿度：MPE：±1.0% ；露点：MPE：±0.2℃\"",
+            "value": 1
+        },
+        {
+            "label": "重复性：0.10mg/L时≤1.5%、0.40mg/L时≤0.5%、0.60mg/L时≤0.5%",
+            "value": 1
+        },
+        {
+            "label": "电压测量不确定度：Urel=0.02%，k=2；温度测量不确定度：U=0.3℃，k=2；",
+            "value": 1
+        },
+        {
+            "label": "U直径=0.01mm（k=2）；U其他=0.03mm（k=2）",
+            "value": 4
+        },
+        {
+            "label": "U=0.12mm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "16位分辨率",
+            "value": 1
+        },
+        {
+            "label": "U=0.007℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "(0～5)V  0～100mA 稳定度：0.02%/min",
+            "value": 1
+        },
+        {
+            "label": "U=0.3   ,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=6%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.85%",
+            "value": 2
+        },
+        {
+            "label": "比差MPE：±0.05%角差MPE：±2‘",
+            "value": 1
+        },
+        {
+            "label": "U=2.5℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "0.0006级",
+            "value": 4
+        },
+        {
+            "label": "MPE:±0.6μm",
+            "value": 1
+        },
+        {
+            "label": "水平角MPE:±0.3″ ;垂直角MPE:±1″;i角MPE::±0.5″ ;准线MPE::±0.1mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.5nm，k=2",
+            "value": 1
+        },
+        {
+            "label": "（300～400）mm",
+            "value": 1
+        },
+        {
+            "label": "电压：Urel=0.005%，k=2,电流：Urel=0.015%，k=2",
+            "value": 1
+        },
+        {
+            "label": "分米刻度尺MPE: ±(0.5μm+1×10-5L)   毫米刻度尺MPE: ±(0.6μm+5×10-6L)  微米刻度尺MPE: ±0.25μm",
+            "value": 1
+        },
+        {
+            "label": "U=0.4℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.1km/h，k=2",
+            "value": 2
+        },
+        {
+            "label": "五种组分气体的示值误差±3%FS",
+            "value": 1
+        },
+        {
+            "label": "DC电压量程：300mV、3V、30V、300V、600V、1000V；AC电压量程：300mV、3V、30V、300V、600V、1000V；DC电流量程：300uA、3mA、30mA、300mA、3A、20A；AC电流量程：3mA、30mA、300mA、10A、20A",
+            "value": 1
+        },
+        {
+            "label": "U=0.02A，k=2",
+            "value": 1
+        },
+        {
+            "label": "平面度(-0.3～0)μm",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2dB",
+            "value": 1
+        },
+        {
+            "label": "U=0.53dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "准确度等级0.005级",
+            "value": 2
+        },
+        {
+            "label": "准确度等级： 0.5级",
+            "value": 1
+        },
+        {
+            "label": "超短基线测量不确定度U=0.6mm，k=2 短基线测量不确定度U=1.6mm+1.6×10-7d，k=2 中、长基线测量不确定度U=1.4mm+6×10-10d，k=2",
+            "value": 1
+        },
+        {
+            "label": "4.0级",
+            "value": 1
+        },
+        {
+            "label": "加速度峰值测量不确定度Urel=3.0%，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: 40\"",
+            "value": 1
+        },
+        {
+            "label": "吸光度：1.07（228.8nm）",
+            "value": 1
+        },
+        {
+            "label": "分度值：0.02mm",
+            "value": 2
+        },
+        {
+            "label": "MPE:15μm+6×10-6L",
+            "value": 1
+        },
+        {
+            "label": "工作基准",
+            "value": 13
+        },
+        {
+            "label": "U=0.3V (k=2)",
+            "value": 1
+        },
+        {
+            "label": "0.1",
+            "value": 1
+        },
+        {
+            "label": "稳定度0.01%/min",
+            "value": 1
+        },
+        {
+            "label": "(-30～+20)℃ 一等",
+            "value": 1
+        },
+        {
+            "label": "温度波动度MPE:±1℃,温度均匀度MPE:±2℃",
+            "value": 1
+        },
+        {
+            "label": "HR:(15-350)bpm;SpO2:(0-100)%;NIBP:(0-40.0)kPa;CO2:(0-150)mmHg。",
+            "value": 1
+        },
+        {
+            "label": "U=1ms(k=2)",
+            "value": 2
+        },
+        {
+            "label": "±0.2℃",
+            "value": 1
+        },
+        {
+            "label": "分辨率：0.1℃",
+            "value": 1
+        },
+        {
+            "label": "符合4级",
+            "value": 2
+        },
+        {
+            "label": "≤±0.2mm",
+            "value": 2
+        },
+        {
+            "label": "U=2.4℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "频率:Urel=2.7×10-6(k=2),电平:U=0.36dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2.0%",
+            "value": 1
+        },
+        {
+            "label": "U=0.℃",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±6μm",
+            "value": 1
+        },
+        {
+            "label": "功率MPE:±0.10dB",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.004mm",
+            "value": 3
+        },
+        {
+            "label": "1×10-6",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.15mm",
+            "value": 1
+        },
+        {
+            "label": "I 级",
+            "value": 2
+        },
+        {
+            "label": "测量不确定度:U=0.11μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "(R15～R25)mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.20dB",
+            "value": 1
+        },
+        {
+            "label": "工作级",
+            "value": 2
+        },
+        {
+            "label": "MPE:±0.1℃",
+            "value": 3
+        },
+        {
+            "label": "度数范围：（0-199.9）（光泽单位）",
+            "value": 1
+        },
+        {
+            "label": "LS级",
+            "value": 6
+        },
+        {
+            "label": "MPE：±1.0s",
+            "value": 1
+        },
+        {
+            "label": "波长：U=1nm,k=2;亮度：Urel=5.0%,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±4.0%",
+            "value": 1
+        },
+        {
+            "label": "准确度等级2级",
+            "value": 1
+        },
+        {
+            "label": "声压级稳定性MPE:±0.2dB",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±5%",
+            "value": 1
+        },
+        {
+            "label": "U=0.004°（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=2.0dB(k=2)",
+            "value": 14
+        },
+        {
+            "label": "分辨力：0.1转/分",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.5×10-6,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±（3μm +5×10 -6L)",
+            "value": 1
+        },
+        {
+            "label": "声压级：U=0.7dB（k=2）",
+            "value": 2
+        },
+        {
+            "label": "试验频率范围：(30-1000)MHz,可对三米法电波暗室、十米法电波暗室进行场地归一化衰减测试",
+            "value": 1
+        },
+        {
+            "label": "H081306:U=（0.01-0.50）mT，k=2;H09526：U=（0.01-0.50）mT，k=2",
+            "value": 1
+        },
+        {
+            "label": "\"精密低值电阻源范围：100mΩ到10kΩ低值电阻源（大电流）范围：25mΩ到1.8kΩ，16个数值泄露电流源范围：0.1mA到30mA泄露电流源测试电压范围：10到250V\"",
+            "value": 1
+        },
+        {
+            "label": "U=0.03N(k=2)",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.5% ，k=2",
+            "value": 4
+        },
+        {
+            "label": "准确度等级:0.01级",
+            "value": 2
+        },
+        {
+            "label": "MPE：±2μm",
+            "value": 1
+        },
+        {
+            "label": "0级",
+            "value": 8
+        },
+        {
+            "label": "MPE:(0～-10%)",
+            "value": 1
+        },
+        {
+            "label": "发射强度最大漂移量≤±2%/30min",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.0%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.008℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=（0.4~1.2）℃,k=2",
+            "value": 2
+        },
+        {
+            "label": "流量准确度等级：1.5级；进侧压力准确度等级：0.5级；出侧压力准确度等级：0.5级；进侧温度最大允许误差：±0.1℃；进出水之间温差最大允许误差：±0.002℃。",
+            "value": 1
+        },
+        {
+            "label": "1GHz-6GHz，100W",
+            "value": 2
+        },
+        {
+            "label": "U=0.1℃",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±5μm",
+            "value": 2
+        },
+        {
+            "label": "空气温度传感器测量不确定度U=0.03℃（k=2）；材料温度传感器测量不确定度U=0.03℃（k=2）；气压传感器测量不确定度U=0.3mmHg（k=2）；湿度传感器测量不确定度U=10%RH（k=2）；空气折射率测量不确定度U=2×10-7（k=2）",
+            "value": 1
+        },
+        {
+            "label": "直流：Urel=0.005% 交流：Urel=0.05%",
+            "value": 2
+        },
+        {
+            "label": "MPE:±(1×10-7×T+0.003)s</sup>",
+            "value": 1
+        },
+        {
+            "label": "50×80mm",
+            "value": 1
+        },
+        {
+            "label": "准确度：2×10-6",
+            "value": 1
+        },
+        {
+            "label": "标准组",
+            "value": 6
+        },
+        {
+            "label": "合格",
+            "value": 4
+        },
+        {
+            "label": "U=0.7μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "频率准确度:7.0×10-6",
+            "value": 1
+        },
+        {
+            "label": "Urel=1×10-4，k=2",
+            "value": 1
+        },
+        {
+            "label": "电平MPE:±0.1dB",
+            "value": 1
+        },
+        {
+            "label": "U=0.10℃　　(k=2)",
+            "value": 2
+        },
+        {
+            "label": "准确度级别：0.1级",
+            "value": 4
+        },
+        {
+            "label": "（0～9.3）Rb 0.2Rb",
+            "value": 1
+        },
+        {
+            "label": "(800～1060)hPa 1hPa",
+            "value": 1
+        },
+        {
+            "label": "速度测量范围(10～180)km/h ±0.5%",
+            "value": 1
+        },
+        {
+            "label": "Y：U=1.0，k=2；x，y：U=0.004，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.7dB(k=2)",
+            "value": 2
+        },
+        {
+            "label": "电压：Urel=0.2%，k=2；",
+            "value": 1
+        },
+        {
+            "label": "1.018V 1.0V 10V 3×10-6",
+            "value": 1
+        },
+        {
+            "label": "U=0.2V(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE：±（3μm +5×10-6L)",
+            "value": 1
+        },
+        {
+            "label": "300mm",
+            "value": 1
+        },
+        {
+            "label": "U=1.0HRC,k=2；U=0.1mg,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: 10μm",
+            "value": 1
+        },
+        {
+            "label": "0.002级",
+            "value": 4
+        },
+        {
+            "label": "=0.030Ω =2",
+            "value": 5
+        },
+        {
+            "label": "(0～50)℃ 0.1℃",
+            "value": 2
+        },
+        {
+            "label": "MPE：±4μm",
+            "value": 3
+        },
+        {
+            "label": "4级",
+            "value": 1
+        },
+        {
+            "label": "Urel=8%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "声速U=2%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "温度记录器：MPE:±0.05℃",
+            "value": 10
+        },
+        {
+            "label": "MPE: ±4μm",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±(0.03μm+5×10-7L)",
+            "value": 1
+        },
+        {
+            "label": "\"ACI:(0~999.9)A;最大允许误差：±（2%读数+5位）（10~100）HzDCI:(0~999.9)A;最大允许误差：±（2%读数+5位）ACV:(0~1000)V;最大允许误差：±（1.5%读数+5位）（20~500）HzDCV:(0~1000)V;最大允许误差：±（1%读数+5位）\"",
+            "value": 1
+        },
+        {
+            "label": "232323",
+            "value": 1
+        },
+        {
+            "label": "U=0.5mm(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=(0.008～0.018)℃,k=2",
+            "value": 4
+        },
+        {
+            "label": "准确度等级: ",
+            "value": 1
+        },
+        {
+            "label": "Urel=3%(k=2)",
+            "value": 4
+        },
+        {
+            "label": "Urel=3.0%（k=2）",
+            "value": 4
+        },
+        {
+            "label": "DCV:Urel=1.2×10-6～10×10-6(k=2);DCI:Urel=8×10-6～3×10-5(k=2);OHM:Urel=3×10-6～3×10-5(k=2)",
+            "value": 2
+        },
+        {
+            "label": "U=0.010℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.87dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE=±1.0HD",
+            "value": 1
+        },
+        {
+            "label": "角度测量范围：左右下方向为0-3度，上方向为0-2度，坐标板的最小分度为1mm；旋转升降台转动范围为0-360度，带锁定功能；激光器垂直坐标板，偏差＜1分",
+            "value": 1
+        },
+        {
+            "label": "温度波动度±0.003℃/15min，水平温差0.003℃",
+            "value": 1
+        },
+        {
+            "label": "最大寄生电势≤0.4μV",
+            "value": 4
+        },
+        {
+            "label": "MPE：±0.05mm",
+            "value": 3
+        },
+        {
+            "label": "MPE: ±1μm",
+            "value": 1
+        },
+        {
+            "label": "0.00001～ 1 ±0.1%",
+            "value": 1
+        },
+        {
+            "label": "控温波动度 ≤0.2℃/min",
+            "value": 1
+        },
+        {
+            "label": "MPE:±(3+L/100)μm；±0.02°.",
+            "value": 1
+        },
+        {
+            "label": "起重能力：在装载中心1370毫米处装载能力2000kg。起升高度：3100mm",
+            "value": 1
+        },
+        {
+            "label": "Urel=4.0%，k=2",
+            "value": 2
+        },
+        {
+            "label": "U=1.2μL，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=（0.2~1.4）℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "电压测量相对扩展不确定度：Urel=0.1%，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.1%　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "精度:0.02%",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±2 μm",
+            "value": 1
+        },
+        {
+            "label": "增益Gain≥48dB,噪声系数≤3.5dB,1dB压缩点P1dB≥8dBm，驻波比VSWR≤2.5:1；",
+            "value": 1
+        },
+        {
+            "label": "U=0.07℃，k=2",
+            "value": 2
+        },
+        {
+            "label": "1.0光泽单位",
+            "value": 1
+        },
+        {
+            "label": "炉温均匀度±0.4℃，炉温稳定度±0.1℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=8.0%，k=2；U=0.1℃，k=2；U=3%RH，k=2",
+            "value": 1
+        },
+        {
+            "label": "DCV：U=0.1V,k=2;DCI：U=0.01A,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2%",
+            "value": 3
+        },
+        {
+            "label": "MPE: ±0.005mm",
+            "value": 1
+        },
+        {
+            "label": "ddzzzz",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.25%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "0.02mm/m",
+            "value": 1
+        },
+        {
+            "label": "U=（0.002～0.007）℃,k=2",
+            "value": 2
+        },
+        {
+            "label": "U=0.3nm，k=2",
+            "value": 4
+        },
+        {
+            "label": "测试频率80MHz-4GHz",
+            "value": 1
+        },
+        {
+            "label": "U=（2.6~5）℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.01mm",
+            "value": 1
+        },
+        {
+            "label": "轴向温度梯度≤0.4℃/10mm",
+            "value": 1
+        },
+        {
+            "label": "0.0001级",
+            "value": 2
+        },
+        {
+            "label": "U=0.8dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.05dB(k=2)",
+            "value": 5
+        },
+        {
+            "label": "MPE=±1.0HA",
+            "value": 1
+        },
+        {
+            "label": "1.0186V 0.005级",
+            "value": 1
+        },
+        {
+            "label": "流量:Urel=4%,k=2；温度：U=0.1℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=4%（k=2）",
+            "value": 3
+        },
+        {
+            "label": "f:10kHz～2.0GHz;V:(0.2～1.5)V (0.3～1.8)%",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：0.05级",
+            "value": 7
+        },
+        {
+            "label": "增益MPE：±0.8%",
+            "value": 1
+        },
+        {
+            "label": "MPE：X、Y轴，±(1.5μm+3.3×10-6L);          Z轴，±(5.0μm+5×10-6L）",
+            "value": 1
+        },
+        {
+            "label": "流量MPE：±2.0%（±1.0%@[20,200]mL/h）;压力MPE：±2.0kPa",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.0%； k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=5%（k=2）",
+            "value": 3
+        },
+        {
+            "label": "测量不确定度：Urel=4%，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.5℃",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.3%",
+            "value": 1
+        },
+        {
+            "label": "Urel=3.5%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.04Ω(k=2)",
+            "value": 1
+        },
+        {
+            "label": "32V/2A",
+            "value": 1
+        },
+        {
+            "label": "Urel=3×10-5，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=1.2μm+6×10-6L，k=2",
+            "value": 1
+        },
+        {
+            "label": "5kPa~7MPa",
+            "value": 1
+        },
+        {
+            "label": "MPE: 1.5μm",
+            "value": 1
+        },
+        {
+            "label": "U=0.002mm(k=2)",
+            "value": 9
+        },
+        {
+            "label": "（-35-100）℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.5%,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=3mL  (k=2 )",
+            "value": 1
+        },
+        {
+            "label": "Urel=9×10-6(k=2)",
+            "value": 1
+        },
+        {
+            "label": "准确度：0.1级",
+            "value": 1
+        },
+        {
+            "label": "U=0.3℃（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=2.2μs(k=2)",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±1′",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：0.5级",
+            "value": 3
+        },
+        {
+            "label": "Urel=2%(k=2)",
+            "value": 3
+        },
+        {
+            "label": "频率响应（1Hz～200Hz）MPE：±0.2dB； （10Hz～100kHz）MPE：±0.1dB。频率MPE：1×10-5+1字。 输出电压MPE：±2.5%（10Hz～100Hz）。衰减幅度：最小分档0.01dB;衰减1dB误差优于±0.05dB，衰减60dB误差优于±0.10dB,衰减90dB误差优于±0.20dB。 谐波失真：小于0.03% 。输出幅度MPE：±2.5%（10Hz～100Hz）",
+            "value": 1
+        },
+        {
+            "label": "流量MPE：±2.0%（±1.0%@[20,200]mL/h）;压力：MPE：±2.0kPa",
+            "value": 1
+        },
+        {
+            "label": "标准",
+            "value": 2
+        },
+        {
+            "label": "III级",
+            "value": 1
+        },
+        {
+            "label": "U=0.2V，k=2",
+            "value": 2
+        },
+        {
+            "label": "频率范围0-40GHz;采集时间25ms,\n触发灵敏度:15mVrms,电压分辨率达1mV。",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：测力Urel=0.37%，k=2；位移U=0.06mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE=±2℃或者MPE=±2%",
+            "value": 1
+        },
+        {
+            "label": "U=0.1 nm，k=2",
+            "value": 1
+        },
+        {
+            "label": "1000mL",
+            "value": 1
+        },
+        {
+            "label": "(150～200)℃ 0.1℃",
+            "value": 1
+        },
+        {
+            "label": "线速度：Urel=0.02%，k=2线距离：Urel=0.01%，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±20%",
+            "value": 1
+        },
+        {
+            "label": "MPE:±4μm",
+            "value": 1
+        },
+        {
+            "label": "DCV:U=0.1V，k=2；DCI: U=0.002mA，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.1%",
+            "value": 2
+        },
+        {
+            "label": "工作频率范围：（50-5000）Hz",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：分度值误差：Urel=4.6%，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.5%　　(k=2)",
+            "value": 3
+        },
+        {
+            "label": "U=0.24dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.1℃",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2m/s",
+            "value": 1
+        },
+        {
+            "label": "U=0.03μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "消光比：U=2.2dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "调幅MPE： ±(1%～6%) 调频MPE： ±(1%～6%)",
+            "value": 1
+        },
+        {
+            "label": "频率:Urel=1.2×10-7，k=2,电压: Urel=1.3%,k=2",
+            "value": 1
+        },
+        {
+            "label": "流量MPE：±2.0%（±1.0%@[20,200]mL/h）;MPE：±2.0kPa",
+            "value": 1
+        },
+        {
+            "label": "U=0.04mm(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2℃，±3%RH",
+            "value": 1
+        },
+        {
+            "label": "符合级",
+            "value": 3
+        },
+        {
+            "label": "工频或变频时各线制的电流电压准确度等级：0.5级；功率因数MPE=±0.01；，三项有功功率、三项无功功率准确度等级：1.5级。",
+            "value": 1
+        },
+        {
+            "label": "MPE=±0.6%",
+            "value": 1
+        },
+        {
+            "label": "U=0.020mm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.4℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "群速 U=1%（k=2）,BUA U=10%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "(10～20000)Hz MPE:±0.02dB",
+            "value": 1
+        },
+        {
+            "label": "电压MPE:±0.5%(AC);±0.05%(DC)频率:Urel=0.01%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "(0.05～10)级",
+            "value": 1
+        },
+        {
+            "label": "\"PM2.5切割器校准装置：适合颗粒类型：PSL标准小球及DEHS液体等粒径范围：（0.1-20）μm可校准：PM2.5切割效率及滤膜效率粉尘仪校准装置：适合颗粒类型：道路扬尘、ISO尘、SAE尘、PSL干粉等粒径范围：（0.1~150）μm可校准：测量范围为（0.1~10）mg/m3及10mg/m3以上的粉尘仪浓度校准\"",
+            "value": 1
+        },
+        {
+            "label": "U=0.05℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度U=0.1s，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: 35μm",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：",
+            "value": 2
+        },
+        {
+            "label": "温度测量最大允许误差：±0.1℃，压力测量最大允许误差：±0.8kPa",
+            "value": 1
+        },
+        {
+            "label": "温度均匀度≤0.01℃，温度波动度≤±0.01℃。",
+            "value": 1
+        },
+        {
+            "label": "康宇测控仪器仪表工程有限公司",
+            "value": 1
+        },
+        {
+            "label": "U=0.10℃，k=2</i>",
+            "value": 1
+        },
+        {
+            "label": "Urel =0.005%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "功率：Urel=3%（k=2）；消光比：U=1dB（k=2）",
+            "value": 1
+        },
+        {
+            "label": "寄生电势＜0.4uV",
+            "value": 1
+        },
+        {
+            "label": "（50～100)℃ 0.1℃",
+            "value": 1
+        },
+        {
+            "label": "球心距测量不确定度：U=0.6μm+1.5×10-6L,k=2.L为球心距标称值。",
+            "value": 1
+        },
+        {
+            "label": "U=0.3℃　　(k=2)",
+            "value": 2
+        },
+        {
+            "label": "MPE：±0.25kPa/MPE：±0.25kPa",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1.5dB",
+            "value": 6
+        },
+        {
+            "label": "MPE: 9μm",
+            "value": 1
+        },
+        {
+            "label": "频率步长：1GHz，频率稳定性：频率变化小于25ppm，幅度稳定性：幅度变化小于±0.1dB",
+            "value": 1
+        },
+        {
+            "label": "U=0.5dB(=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE: 0.007mm",
+            "value": 1
+        },
+        {
+            "label": "（300～1100）℃ 标准组",
+            "value": 1
+        },
+        {
+            "label": "水平温场≤0.01℃;垂直温场≤0.02℃",
+            "value": 1
+        },
+        {
+            "label": "频率范围：30MHz-1GHz；符合CISPR25-2016中关于ALSE暗室长线法的测试流程和要求，可支持150 kHz – 1 GHz范围内的ALSE暗室长线法测试",
+            "value": 1
+        },
+        {
+            "label": "配备监测分压器，有效值100kV，准确度等级1.0级",
+            "value": 1
+        },
+        {
+            "label": "(0～30)mm 1级",
+            "value": 1
+        },
+        {
+            "label": "MPE :±（0.05%×读数+0.02%×量程）",
+            "value": 1
+        },
+        {
+            "label": "外尺寸测量，MPE: ±(0.05μm+5×10-7L) 内尺寸测量，MPE: ±(0.22μm+1×10-6L)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.1℃/MPE:±0.1℃",
+            "value": 2
+        },
+        {
+            "label": "Urel=0.020%，k=2.",
+            "value": 1
+        },
+        {
+            "label": "U=0.030m/s（k=2）",
+            "value": 1
+        },
+        {
+            "label": "力值MPE:±0.01%",
+            "value": 1
+        },
+        {
+            "label": "工作壁厚≥1.2mm ±0.1mm",
+            "value": 1
+        },
+        {
+            "label": "温度波动度 不确定度U=0.004℃(k=2)；均匀度不确定度U=0.005℃(k=2)。",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.01 %",
+            "value": 1
+        },
+        {
+            "label": "5.00E-04",
+            "value": 1
+        },
+        {
+            "label": "Urel=（5.5~6.0）% (k=2)",
+            "value": 2
+        },
+        {
+            "label": "2.0级",
+            "value": 3
+        },
+        {
+            "label": "30s 1等",
+            "value": 1
+        },
+        {
+            "label": "(20～140)Hz 0.05dB",
+            "value": 1
+        },
+        {
+            "label": "DCV：Urel=0.005%~0.006% (k=2),DCI:Urel=0.02%~0.03%(k=2),OHM:Urel=0.005% ~0.05% (k=2),ACV:Urel=0.02%~0.03% (k=2),ACI:Urel=0.03%~0.08% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.2mm/m",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.020mm",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±(0.03mm+3.0×10-5L)",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：",
+            "value": 3
+        },
+        {
+            "label": "MPE：±2.5%或±0.5J",
+            "value": 2
+        },
+        {
+            "label": "测量DN50水平管线压力",
+            "value": 1
+        },
+        {
+            "label": "温压记录器：压力MPE:±1.0kPa；温度MPE:±0.05℃ 温度记录器：MPE:±0.05℃",
+            "value": 1
+        },
+        {
+            "label": "U=0.10℃，k=2",
+            "value": 3
+        },
+        {
+            "label": "MPE：±0.001g/mL",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.001%,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.5%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE:0.01mm",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：Urel=0.02%，k=2",
+            "value": 1
+        },
+        {
+            "label": "(1×10-7～2.1111110)V 0.0001级",
+            "value": 1
+        },
+        {
+            "label": "频率: Urel=1.2×10-7 (k=2); 电压幅度: Urel=1.3% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "频率：Urel=1.2×10-7，k=2，电压：Urel=1.3%，k=2",
+            "value": 1
+        },
+        {
+            "label": "50Hz输入阻抗：U=2.0（k=2）；50Hz传输阻抗：U=1.5（k=2）",
+            "value": 1
+        },
+        {
+            "label": "扩展不确定度U=0.6μm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：轴力Urel=0.80%，k=2；扭矩Urel=1.0%，k=2",
+            "value": 1
+        },
+        {
+            "label": "F2",
+            "value": 1
+        },
+        {
+            "label": "U=1.5℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.03mm+0.1H/100　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.6dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "测试频率范围DC-18GHz",
+            "value": 2
+        },
+        {
+            "label": "24h 0.01s",
+            "value": 1
+        },
+        {
+            "label": "速度MPE：±0.5%",
+            "value": 2
+        },
+        {
+            "label": "U=(0.25～0.95)dB(k=2)",
+            "value": 6
+        },
+        {
+            "label": "U=0.20~0.30℃，k=2。",
+            "value": 1
+        },
+        {
+            "label": "±0.5°",
+            "value": 1
+        },
+        {
+            "label": "(0～1600)℃ ±0.5℃",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±30%FS",
+            "value": 1
+        },
+        {
+            "label": "（250～300）℃ MPE:±0.25℃",
+            "value": 1
+        },
+        {
+            "label": "DCV：Urel=3E-5；ACV：Urel=6E-4 （k=2）",
+            "value": 1
+        },
+        {
+            "label": "电压U=0.2V，k=2;电流U=0.10A，k=2",
+            "value": 1
+        },
+        {
+            "label": "ACI:(0~2000)A；最大允许误差：±（1.5%读数+15位）（10~100）HzDCI:(0~2000)A；最大允许误差：±（1.5%读数+5位）ACV:(0~600)V；最大允许误差：±（1%读数+10字）（10~100）HzDCV:(0~1000)V;最大允许误差：±（1%读数+5字）",
+            "value": 1
+        },
+        {
+            "label": "MPE:0.1μm",
+            "value": 2
+        },
+        {
+            "label": "最大示值误差：-0.1%",
+            "value": 1
+        },
+        {
+            "label": "5×10-4,k=2",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.05s（时间间隔10s）；最大允许误差：±0.07s（时间间隔10min）；最大允许误差：±0.10s（时间间隔1h）；最大允许误差：±0.5 s（时间间隔1d（日差）",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.02mm",
+            "value": 1
+        },
+        {
+            "label": "2×E-5",
+            "value": 1
+        },
+        {
+            "label": "-9.99999～+9.99999",
+            "value": 1
+        },
+        {
+            "label": "分度值0.01℃，一等",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.3mm",
+            "value": 1
+        },
+        {
+            "label": "最大寄生电势 ≤ 0.4μV",
+            "value": 1
+        },
+        {
+            "label": "亮度：Urel=2.5%，k=2；色度：U（x）＝U（y）=0.003，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=5×10-8 ,k=2",
+            "value": 1
+        },
+        {
+            "label": "(-30～+20)℃ 0.1 ℃",
+            "value": 1
+        },
+        {
+            "label": "相关色温U=14K,k=2;色品坐标U=0.0015,k=2;总光通量Urel=1.5%,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.014%，k=2",
+            "value": 1
+        },
+        {
+            "label": "频率：Urel=1.2×10-7，k=2;电压：Urel=1.3%，k=2",
+            "value": 2
+        },
+        {
+            "label": "MPE：±0.1N",
+            "value": 1
+        },
+        {
+            "label": "U=0.02dB (k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=1.0℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "露点分辨力：0.1℃",
+            "value": 1
+        },
+        {
+            "label": "(0.01～100000)Ω 0.01级",
+            "value": 1
+        },
+        {
+            "label": "管电压：Urel= 2.0%（k = 2）剂量率：Urel= 3.0%（k = 2）照度：Urel= 2.0%（k= 2）",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.2%　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "稳定度：0.05%/2h",
+            "value": 1
+        },
+        {
+            "label": "Urel =0.5%(k=2)",
+            "value": 2
+        },
+        {
+            "label": "频率准确度:2.0×10-6,电平MPE:±1.1dB",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.15%（k=2）",
+            "value": 2
+        },
+        {
+            "label": "U=0.10℃,k=2",
+            "value": 3
+        },
+        {
+            "label": "电压量程4V-1000V",
+            "value": 1
+        },
+        {
+            "label": "U=0.3℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.3%　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.4×10-4，k=2",
+            "value": 1
+        },
+        {
+            "label": "500mm",
+            "value": 1
+        },
+        {
+            "label": "（0.1～50）μm时MPE：±1μm；（50～1000）μm时MPE：±2%",
+            "value": 1
+        },
+        {
+            "label": "U=1.2 ℃　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "Urel=(2-3)×10-5，k=2",
+            "value": 1
+        },
+        {
+            "label": "测微目镜MPE: 0.010mm",
+            "value": 1
+        },
+        {
+            "label": "MPE： 10Hz～100kHz；±0.1dB；101Hz～200kHz; ±0.2dB；201Hz～500kH; ±0.5dB z",
+            "value": 1
+        },
+        {
+            "label": "三等",
+            "value": 3
+        },
+        {
+            "label": "MPE: ±3μm",
+            "value": 5
+        },
+        {
+            "label": "U=0.5μm;k=2",
+            "value": 2
+        },
+        {
+            "label": "准确度等级0.3级",
+            "value": 2
+        },
+        {
+            "label": "湿度测量最大允许误差：±0.1℃，相对湿度测量最大允许误差：±2%，压力测量最大允许误差：±0.8kPa",
+            "value": 1
+        },
+        {
+            "label": "MPE：±1hPa",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.2%",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.8Pa",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±2%",
+            "value": 1
+        },
+        {
+            "label": "Z向：I级",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.3%",
+            "value": 4
+        },
+        {
+            "label": "U=7.7(U/I)(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.02 mm　　(k=2)",
+            "value": 7
+        },
+        {
+            "label": "U=0.02mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "分辨率1dB, 1级",
+            "value": 2
+        },
+        {
+            "label": "U (Y)=1.8 , U (x)=U (y)=0.006  (k=2)",
+            "value": 1
+        },
+        {
+            "label": "电压：U=0.2V（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=1.0 dB（k=2）",
+            "value": 1
+        },
+        {
+            "label": "±0.20mm",
+            "value": 1
+        },
+        {
+            "label": "U= 0.25℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "电平MPE：±0.48dB",
+            "value": 1
+        },
+        {
+            "label": "直流电压:MPE: ±(0.015% of reading + 0.0008)V（20V档）；MPE: ±(0.015% of reading + 0.006)V（200V档）",
+            "value": 1
+        },
+        {
+            "label": "U=(0.25～0.32)dB(k=2)",
+            "value": 2
+        },
+        {
+            "label": "\"温度：U=（0.02～0.28）℃,k=2；电压：U=（0.001～0.015）mV,k=2；电流：U=（0.0005～0.010）mA,k=2；电阻：U=（0.003～0.010）Ω,k=2；\"",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.5%, k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE= ±1cm",
+            "value": 1
+        },
+        {
+            "label": "U=0.25mL，k=2",
+            "value": 1
+        },
+        {
+            "label": "\"牵引车:排量/功率：11800mL/279kW,2轴挂车：3轴BB桥，电动支腿箱式货车：排量/功率：5900mL/125kW，2轴\"",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.01%",
+            "value": 1
+        },
+        {
+            "label": "ACV/DCV:±(0.5%读数+2个字),ACI/DCI:±(0.5%读数+2个字),时间:±(1%读数+0.2s)",
+            "value": 2
+        },
+        {
+            "label": "\"准确度等级：0.2级\"",
+            "value": 1
+        },
+        {
+            "label": "I级",
+            "value": 7
+        },
+        {
+            "label": "符合0.5级",
+            "value": 1
+        },
+        {
+            "label": "0.075级",
+            "value": 4
+        },
+        {
+            "label": "部分温度测量结果不确定度U=0.1℃,k=2;温度测量结果不确定度U=0.80℃,k=2;压力记录器符合0.2级。",
+            "value": 1
+        },
+        {
+            "label": "温度：MPE=±0.5℃湿度：（10～85）%RH  MPE=±3%RH;其余 MPE=±5%RH",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±(0.4μm+1.2×10-6L)",
+            "value": 1
+        },
+        {
+            "label": "60°固定测试角度",
+            "value": 1
+        },
+        {
+            "label": "U=0.007J，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±20%FS",
+            "value": 2
+        },
+        {
+            "label": "U=0.2 mm　　(k=2)",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±(1+H/200)μm",
+            "value": 1
+        },
+        {
+            "label": "0.01 级",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：（0-1）s： U=0.5ms，k=2；（1-5）s： U=0.001s，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.03mm",
+            "value": 3
+        },
+        {
+            "label": "Urel=0.5%  k=2",
+            "value": 6
+        },
+        {
+            "label": "500VA",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.6%,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.01mm（k=2）",
+            "value": 2
+        },
+        {
+            "label": "（1～400）km/h 0.2km/h",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.5μm",
+            "value": 2
+        },
+        {
+            "label": "U=5×10-5，k=2",
+            "value": 1
+        },
+        {
+            "label": "（0-1）μmol/mol：Urel=1.6%，k=2；（1-35）μmol/mol：Urel=2.1%，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.5%,k=2",
+            "value": 2
+        },
+        {
+            "label": "温度U=0.12℃,k=2;压力Urel=0.05%FS,k=2",
+            "value": 1
+        },
+        {
+            "label": "温度：U=0.2,k=2；湿度：U=1.4%RH,k=2；压力：U=0.2hPa,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1×10-7",
+            "value": 2
+        },
+        {
+            "label": "U=0.1%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.1%",
+            "value": 2
+        },
+        {
+            "label": "平行度MPE:2μm",
+            "value": 3
+        },
+        {
+            "label": "MPE:±4%",
+            "value": 1
+        },
+        {
+            "label": "U=(0.20+1.5L)μm，k=3， L单位为m",
+            "value": 1
+        },
+        {
+            "label": "MPE:频率：±0.5%；电压:±1%/MPE:频率：±0.5%；电压:±1%；周期：±0.5%",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.05%　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "(20～20000)Hz 0.2dB",
+            "value": 1
+        },
+        {
+            "label": "U=0.2mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "电压：Urel=3.3%，k=2",
+            "value": 1
+        },
+        {
+            "label": "准确度等级： ",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.02mm",
+            "value": 3
+        },
+        {
+            "label": "最大允许误差: ±1%",
+            "value": 1
+        },
+        {
+            "label": "0.1Ω～1MΩ ±(0.01%+2mΩ)",
+            "value": 1
+        },
+        {
+            "label": "U=0.10 ℃　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "四轴刚性车辆",
+            "value": 1
+        },
+        {
+            "label": "分度值0.01mm/m, MPE: ±(1+A×2%)Δ  分度值0.001mm/m, MPE：±(1+A×2%)Δ",
+            "value": 2
+        },
+        {
+            "label": "最大允许误差：±0.03 mm",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2mm",
+            "value": 1
+        },
+        {
+            "label": "Urel=1% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.2″",
+            "value": 1
+        },
+        {
+            "label": "频率Urel=5×10-9（k=2）； 功率Urel=0.2dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.1℃,K=2",
+            "value": 1
+        },
+        {
+            "label": "Y：U=0.7，k=2；x，y：U=0.004，k=2",
+            "value": 1
+        },
+        {
+            "label": "5位",
+            "value": 1
+        },
+        {
+            "label": "平面度MPE:0.1μm; 平行度MPE:1.0μm",
+            "value": 1
+        },
+        {
+            "label": "U=(0.01～0.03)kV (k=2)",
+            "value": 1
+        },
+        {
+            "label": "226Ra比活度666Bq/kg,U=4.0%,k=2; 232Th比活度613Bq/kg,U=4.2%,k=2; 40K比活度2.51E3Bq/kg,U=4.2%,k=2.",
+            "value": 1
+        },
+        {
+            "label": "-",
+            "value": 1
+        },
+        {
+            "label": "U=16μL，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=1% （k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±20nm",
+            "value": 1
+        },
+        {
+            "label": "U=0.5μm，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.003°，k=2",
+            "value": 1
+        },
+        {
+            "label": "温度最大允许误差：±0.1℃，相对湿度测量最大允许误差：±2%。",
+            "value": 1
+        },
+        {
+            "label": "温度： MPE:±0.3℃ 湿度： MPE:±3%RH",
+            "value": 1
+        },
+        {
+            "label": "MPE:±（1×10-7×T+0.003s）",
+            "value": 1
+        },
+        {
+            "label": "U=0.10g,k=2",
+            "value": 1
+        },
+        {
+            "label": "3级",
+            "value": 9
+        },
+        {
+            "label": "Urel=1.0%，k=2",
+            "value": 9
+        },
+        {
+            "label": "±0.27mm",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.3%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "(200～250)℃ 0.1℃",
+            "value": 1
+        },
+        {
+            "label": "U=（0.5～2.4）℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "频率：MPE:±0.5%；电压 MPE:±1%",
+            "value": 1
+        },
+        {
+            "label": "带宽40MHz.采样率2.5Gs/s，",
+            "value": 1
+        },
+        {
+            "label": "（0.05~25）mL/min,MPE:±1.0%；（0.25~5.0）mL/min,MPE:±0.5%",
+            "value": 1
+        },
+        {
+            "label": "\"频率范围：（20-8000）Hz测量范围：（30-130）dB频率计数：A、C、Z\"",
+            "value": 1
+        },
+        {
+            "label": "（1.01860～1.01867）V 一等",
+            "value": 1
+        },
+        {
+            "label": "流场均匀性： 优于0.5%； 流场稳定性：优于0.5%",
+            "value": 1
+        },
+        {
+            "label": "F2等级",
+            "value": 3
+        },
+        {
+            "label": "最大允许误差：直流电阻:0.1%；最大允许误差：直流毫安表:0.1%",
+            "value": 1
+        },
+        {
+            "label": "Urel=4.0%~6.4%,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2μm",
+            "value": 2
+        },
+        {
+            "label": "1Ω 工作基准",
+            "value": 6
+        },
+        {
+            "label": "准确度等级MPE：±0.05°（0°和90°）",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：\n前束角：±1′\n外倾角角：±1′\n主销内倾角：±4′\n主销外倾角：±3′",
+            "value": 1
+        },
+        {
+            "label": "电压Urel=0.9%，k=2 时间Urel=0.7%，k=2",
+            "value": 1
+        },
+        {
+            "label": "5等",
+            "value": 3
+        },
+        {
+            "label": "MPE:±1次/分（±0.02Hz）",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.05℃",
+            "value": 2
+        },
+        {
+            "label": "测量不确定度：U=0.008mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.1℃,k=2",
+            "value": 2
+        },
+        {
+            "label": "Urel = 1.0 %，k =2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±5×10-5",
+            "value": 1
+        },
+        {
+            "label": "2×10-12/10s",
+            "value": 1
+        },
+        {
+            "label": "＞1000cd/m2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.1℃",
+            "value": 2
+        },
+        {
+            "label": "亮度：Urel =3.0%；照度： Urel =1.5% ( k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.10mm",
+            "value": 2
+        },
+        {
+            "label": "级合格",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2mm",
+            "value": 1
+        },
+        {
+            "label": "额定电流5A;阻值：0.2Ω;准确度0.01级",
+            "value": 1
+        },
+        {
+            "label": "M2级",
+            "value": 1
+        },
+        {
+            "label": "7/50 MPE:±1.0μm \n15/100、15/50 MPE:±2.0μm\n30/100、30/50 MPE:±4.0μm \n60/100 MPE:±8.0μm",
+            "value": 1
+        },
+        {
+            "label": "温度U=0.20℃,k=2;湿度U=2.0%RH,k=2",
+            "value": 1
+        },
+        {
+            "label": "温度：U=0.20℃,k=2；湿度：U=1.4%RH,k=2.",
+            "value": 1
+        },
+        {
+            "label": "MPE:±(1×10-7×T+0.003)s",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.5%(k=2)",
+            "value": 4
+        },
+        {
+            "label": "1kg 砝码MPE: ±30g；5kg 砝码MPE: ±50g",
+            "value": 1
+        },
+        {
+            "label": "声压级(电信号)扩展不确定度：U=0.1dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度:U=0.01μm, k=2",
+            "value": 2
+        },
+        {
+            "label": "MPE:潮气量±3%或±10mL；压力±0.1kPa；氧浓度：±2%",
+            "value": 1
+        },
+        {
+            "label": "U=2.4mK,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.2°，k=2",
+            "value": 2
+        },
+        {
+            "label": "±（0.35%FS+1）℃",
+            "value": 1
+        },
+        {
+            "label": "频率响应(功率书出，20Hz-20KHz）：正负1dB",
+            "value": 1
+        },
+        {
+            "label": "1×10-12/1s",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.01%*读数",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：Urel=0.19%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=1.0nm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "剂量率：Urel= 3.0%（k= 2）",
+            "value": 2
+        },
+        {
+            "label": "功率：U=0.02dB（k=2）；中心波长：U=0.010nm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE：±3%",
+            "value": 2
+        },
+        {
+            "label": "MPE: ± 0.2″",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1.5%",
+            "value": 2
+        },
+        {
+            "label": "Urel=3.4% ( k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.00050mV，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±(1.0μm+ 5×10-6L)",
+            "value": 1
+        },
+        {
+            "label": "±60μm内，MPE:±0.2μm；±90μm内，MPE:±0.25μm",
+            "value": 5
+        },
+        {
+            "label": "七位半",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±12HLD",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±(0.5%|L| + 1个分辨力)",
+            "value": 1
+        },
+        {
+            "label": "2×10-6",
+            "value": 1
+        },
+        {
+            "label": "幅值测量相对扩展不确定度：Urel=4.3%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.010mm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE：±（1μm +10×10 -6L)",
+            "value": 1
+        },
+        {
+            "label": "Urel=10% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=1.5dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "Pt100：MPE=±（0.15℃＋0.002|t|）；K型热电偶：准确度等:I级；湿度传感器：MPE:±2.0%RH",
+            "value": 1
+        },
+        {
+            "label": "速度灵敏度校准结果不确定度：Urel=1.5%（k=2）",
+            "value": 3
+        },
+        {
+            "label": "U=0.15℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "电压：Urel=0.01%，k=2。电流：Urel=0.03%，k=2。",
+            "value": 1
+        },
+        {
+            "label": "U=0.20dB(k=2)",
+            "value": 3
+        },
+        {
+            "label": "频率范围DC-18GHz",
+            "value": 1
+        },
+        {
+            "label": "直流电压MPE:±0.002%;交流电压MPE:±0.04%;直流电流MPE:±0.03%;交流电流MPE:±0.1%",
+            "value": 1
+        },
+        {
+            "label": "直线度MPE： 1.0μm",
+            "value": 1
+        },
+        {
+            "label": "±（0.3%FS+1)℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.32%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "采样频率：20Hz-20kHz；频率响应：优于±0.2dB;总谐波失真：≤0.01%；串音衰减：大于等于98dB;额定增益：优于±1dB",
+            "value": 1
+        },
+        {
+            "label": "U=0.7dB（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.018J(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.5N/cm；k=2",
+            "value": 1
+        },
+        {
+            "label": "见不确定度/U=0.7%,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.1°",
+            "value": 2
+        },
+        {
+            "label": "U=0.09dB,k=2",
+            "value": 1
+        },
+        {
+            "label": "开路电压峰值：U=0.16kV(k=2)",
+            "value": 1
+        },
+        {
+            "label": "0.5mm",
+            "value": 1
+        },
+        {
+            "label": "无",
+            "value": 1
+        },
+        {
+            "label": "(0--1772)℃ 20mm",
+            "value": 1
+        },
+        {
+            "label": "4位半",
+            "value": 2
+        },
+        {
+            "label": "电流范围：(0.000-6.000)A，测量不确定度：U=0.03A，k=2；电流范围：(6.00-60.00)A，测量不确定度：U=0.15A，k=2；电流范围：(60.0-600.0)A，测量不确定度：U=2.0A，k=2",
+            "value": 1
+        },
+        {
+            "label": "制动力范围：（0-400*2）daN",
+            "value": 1
+        },
+        {
+            "label": "MPE=±12HL",
+            "value": 1
+        },
+        {
+            "label": "MPE： ± 0.1℃",
+            "value": 1
+        },
+        {
+            "label": "测量结果的不确定度（k=2）：0.5%（参考点160.0Hz），2.0%(5Hz~10kHz), 3.0%(10kHz~20kHz)",
+            "value": 1
+        },
+        {
+            "label": "U=2s,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.010mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "电压测量相对扩展不确定度：=0.01%，=2。电流测量相对扩展不确定度：=0.03%，=2。",
+            "value": 1
+        },
+        {
+            "label": "U=0.15℃,k=2",
+            "value": 7
+        },
+        {
+            "label": "温度MPE：±0.05%FS;湿度MPE：±1.5%RH",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±3\"",
+            "value": 1
+        },
+        {
+            "label": "U=0.3dB(k=2)",
+            "value": 2
+        },
+        {
+            "label": "力臂长度MPE:±0.03%",
+            "value": 3
+        },
+        {
+            "label": "MPE: ± 0.03J",
+            "value": 1
+        },
+        {
+            "label": "U=1.0℃（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.01 mm　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "电流：20μA/200μA/2mA/20mA电流：30V~300V 50Hz 0.06%+0.04%电阻：0~3kΩ 0.1%",
+            "value": 1
+        },
+        {
+            "label": "温度U=0.20℃，k=2；湿度U=1.4%RH，k=2",
+            "value": 1
+        },
+        {
+            "label": "灵敏度级：U=3.2dB，k=2",
+            "value": 2
+        },
+        {
+            "label": "U=0.002mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "级",
+            "value": 4
+        },
+        {
+            "label": "Urel=5%，k=2",
+            "value": 2
+        },
+        {
+            "label": "GBW13602-13613",
+            "value": 1
+        },
+        {
+            "label": "8/50 MPE:±1.0μm \n15/50 MPE:±2.0μm",
+            "value": 1
+        },
+        {
+            "label": "Ⅱ级",
+            "value": 2
+        },
+        {
+            "label": "频率范围：80MHz-18GHz；≥70W@80MHz-1000MHz；≥35W@700MHz-5.5GHz; ≥30W@5.5GHz-6GHz；≥20W@6GHz-18GHz；",
+            "value": 1
+        },
+        {
+            "label": "U=0.02°（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.56dB ;U=0.47°",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.0%，k=2",
+            "value": 2
+        },
+        {
+            "label": "DCV:Urel=0.005%~0.006% (k=2),DCI:Urel=0.01%~0.02%(k=2),OHM:Urel=0.002%~0.02% (k=2),ACV:Urel=0.02% ~0.03% (k=2),ACI:Urel=0.03%~0.04% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=(0.06×101~0.05×107) Copy/μL, k=2",
+            "value": 1
+        },
+        {
+            "label": "电压：Urel=0.3%;k=2电流Urel=0.3%;k=2频率：Urel=0.02Hz；k=2功率因数：U=0.002；k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±（0.5A%+0.02）dB",
+            "value": 1
+        },
+        {
+            "label": "（0～30)%",
+            "value": 1
+        },
+        {
+            "label": "MPE：±（3x10-6x读数+7*10-6x量程）",
+            "value": 1
+        },
+        {
+            "label": "U=0.1℃，k=2.",
+            "value": 1
+        },
+        {
+            "label": "160Hz:Urel=0.5%(k=2)(5～10k)Hz:Urel=2.0%(k=2)(10k～20k)Hz:Urel=3.0%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=2.2,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.5μm, k=2",
+            "value": 4
+        },
+        {
+            "label": "MPE: ±0.05°",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：U=0.030s，k=2",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：",
+            "value": 4
+        },
+        {
+            "label": "天津市科器高新技术公司",
+            "value": 1
+        },
+        {
+            "label": "MPE: 0.5μm",
+            "value": 1
+        },
+        {
+            "label": "U=0.2V",
+            "value": 2
+        },
+        {
+            "label": "准确度：0.05℃+0.01%RD",
+            "value": 2
+        },
+        {
+            "label": "色温范围：（2000~9000）K;光谱范围：（380~780）nm；照度范围：（1~100000）lx",
+            "value": 1
+        },
+        {
+            "label": "12倍",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±(2%读数+0.3μA)",
+            "value": 1
+        },
+        {
+            "label": "MPE：±2.5%",
+            "value": 1
+        },
+        {
+            "label": "输出电压：MPE=±10%",
+            "value": 1
+        },
+        {
+            "label": "扩展不确定度:(MPE)≤0.3%　　(k=2)\n质量流量计准确度等级不低于0.15级,重复性不大于0.075%\n安全阀开启压力:0.72MPa\n数字压力表:0.2级",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.20mL",
+            "value": 1
+        },
+        {
+            "label": "流量范围：50~5000ml/min",
+            "value": 1
+        },
+        {
+            "label": "平面度：（-0.3～0）μm",
+            "value": 1
+        },
+        {
+            "label": "热电偶直流电压MPEV=0.015%FS+10μV;直流电流MPEV=0.01%FS+2μA",
+            "value": 1
+        },
+        {
+            "label": "124.0dB 0.2dB",
+            "value": 1
+        },
+        {
+            "label": "Urel=4%,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±1.5%",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：0.01℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=3.0×10-5,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=3.2%～0.25%，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.1%，k=2",
+            "value": 3
+        },
+        {
+            "label": "频率准确度:1.0×10-7",
+            "value": 2
+        },
+        {
+            "label": "MPE:±0.0003%",
+            "value": 1
+        },
+        {
+            "label": "速度示值误差：±0.04km/h(0.1km/h~20km/h)  ±0.2%（20km/h~130km/h）",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.1D",
+            "value": 1
+        },
+        {
+            "label": "U=0.02，k=2 （D≤2.0）； U=0.03，k=2 （2.0＜D≤4.0）",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2℃",
+            "value": 4
+        },
+        {
+            "label": "测量不确定度:  小端U=1.0μm, k=2.58；  大端U=1.5μm,  k=2.58",
+            "value": 1
+        },
+        {
+            "label": "轴向温度梯度≤0.5℃/10mm",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：",
+            "value": 1
+        },
+        {
+            "label": "U=0.3dB,k=2(＜45dB), U=0.5dB,k=2[(45dB~50)dB]",
+            "value": 1
+        },
+        {
+            "label": "线纹：U=0.1 mm　　(k=2)\n角度：U=2'　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.1V，k=2",
+            "value": 3
+        },
+        {
+            "label": "温度U=0.1℃,k=2,湿度U=1.4%RH,k=2",
+            "value": 1
+        },
+        {
+            "label": "2匹",
+            "value": 1
+        },
+        {
+            "label": "长度：U=0.003mm，k=2；垂直度：U=1.0μm，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.10dB，k=2",
+            "value": 2
+        },
+        {
+            "label": "扫描范围＞175ps；波长范围：（700-1800）nm；自由空间光输入和光纤耦合输入；输出接口RS232",
+            "value": 1
+        },
+        {
+            "label": "孔间差＜1mK，稳定度优于2mK/10min。",
+            "value": 1
+        },
+        {
+            "label": "\"600VDC,±0.003%rdg+3d。600VAC,±0.08%rdg+5d100mADC,±0.02%rdg+5d，100mAAC±0.1%rdg+5dΩ：2w，4w。4w精度：±(0.005%rd+0.001%rg)\"",
+            "value": 1
+        },
+        {
+            "label": "灵敏度U=1.2dB,k=2",
+            "value": 2
+        },
+        {
+            "label": "工作频率：9kHz-40GHz",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2℃ ，分辨力0.001℃",
+            "value": 1
+        },
+        {
+            "label": "-40℃~200℃，±2℃",
+            "value": 1
+        },
+        {
+            "label": "U=0.3V（k=2）",
+            "value": 1
+        },
+        {
+            "label": "\"主要参数：mV/V准确度：0.010%+0.010%\"",
+            "value": 2
+        },
+        {
+            "label": "垂直温场1.0℃",
+            "value": 1
+        },
+        {
+            "label": "\"\t\"",
+            "value": 1
+        },
+        {
+            "label": "相关色温U=20K，k=2;色品坐标U=0.0050,k=2;有效光强Urel=4.0%,k=2",
+            "value": 1
+        },
+        {
+            "label": "电压MPE:±1.5%",
+            "value": 2
+        },
+        {
+            "label": "MPE:±0.065%/MPE:±0.065%",
+            "value": 3
+        },
+        {
+            "label": "液位最大误差0.4mm，流量最大误差0.31%",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：0.01级",
+            "value": 2
+        },
+        {
+            "label": "电流U=（0.00009-0.00015）mA，k=2;电阻U=0.0005Ω，k=2；电压U=（0.00002-0.00004）V，k=2",
+            "value": 1
+        },
+        {
+            "label": "透光率：70.97%，不透光度：29.03%，测量结果的扩展不确定度：U=0.30%,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.98%～0.02%，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2.6μm",
+            "value": 1
+        },
+        {
+            "label": "符合2等",
+            "value": 2
+        },
+        {
+            "label": "吸声系数MPE：±（6%×α+0.05）\n声源稳定性MPE：±0.2 dB/h",
+            "value": 1
+        },
+        {
+            "label": "（1-10）ml",
+            "value": 1
+        },
+        {
+            "label": "0～800mm ±1mm",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.06μV",
+            "value": 1
+        },
+        {
+            "label": "0.02S级",
+            "value": 2
+        },
+        {
+            "label": "MPE：±0.5%",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1%FS",
+            "value": 1
+        },
+        {
+            "label": "MPE：潮气量±3%或±10mL；压力±0.1kPa；氧浓度±2%",
+            "value": 1
+        },
+        {
+            "label": "U=-0.01℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "（0～50)℃ 0.020℃",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±2μm",
+            "value": 2
+        },
+        {
+            "label": "U=0.16dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "水平目标：MPE=±0.3″  竖直目标：MPE=±1.0″",
+            "value": 1
+        },
+        {
+            "label": "100μL  MPE:±2%  200μL MPE:±1.5%",
+            "value": 1
+        },
+        {
+            "label": "Urel=2%～3%, k=2",
+            "value": 1
+        },
+        {
+            "label": "(0-100)℃",
+            "value": 1
+        },
+        {
+            "label": "U=2×10&minus;7　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±20%",
+            "value": 2
+        },
+        {
+            "label": "(0--1800)℃ 0.5℃",
+            "value": 1
+        },
+        {
+            "label": "U=0.5dB（k=2)",
+            "value": 1
+        },
+        {
+            "label": "A=0.000001",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：",
+            "value": 2
+        },
+        {
+            "label": "测量不确定度:U=0.12μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "温度波动度：±0.05℃/10min；扩展不确定度U=0.1℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "±0.01％",
+            "value": 1
+        },
+        {
+            "label": "MPE：±(0.02～0.05)mm",
+            "value": 2
+        },
+        {
+            "label": "功率：U=0.19dB（k=2）；波长：U=0.0017nm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "Urel=4，k=2",
+            "value": 1
+        },
+        {
+            "label": "频率Urel=0.01%，k=2;幅值Urel=0.2%，k=2",
+            "value": 1
+        },
+        {
+            "label": "（20-200）μl",
+            "value": 1
+        },
+        {
+            "label": "0.5dB",
+            "value": 2
+        },
+        {
+            "label": "M1等",
+            "value": 1
+        },
+        {
+            "label": "准确度等级0.3级，最大市值误差-0.10%",
+            "value": 1
+        },
+        {
+            "label": "0.01s",
+            "value": 1
+        },
+        {
+            "label": "U=1.4光泽单位， k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±(5~16)μm",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2℃",
+            "value": 2
+        },
+        {
+            "label": "U=0.3nm（k=2）",
+            "value": 2
+        },
+        {
+            "label": "灵敏度级：U=3.2dB（k=2）",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±(0.03+1.5ni△λ/λ)μm",
+            "value": 3
+        },
+        {
+            "label": "Urel=5%(k=2)",
+            "value": 2
+        },
+        {
+            "label": "符合CISPR15的要求",
+            "value": 1
+        },
+        {
+            "label": "U=0.5V，k=2",
+            "value": 3
+        },
+        {
+            "label": "MPE:±0.01s",
+            "value": 1
+        },
+        {
+            "label": "测试频率范围30MHz-40GHz",
+            "value": 1
+        },
+        {
+            "label": "d=0.01mg；准确度等级级",
+            "value": 1
+        },
+        {
+            "label": "（-2.5～2.5)mV/V 0.005%",
+            "value": 1
+        },
+        {
+            "label": "±（3%*读数+0.0025VA）",
+            "value": 1
+        },
+        {
+            "label": "频率Urel=1×10-10（k=2）； 功率Urel=0.2dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.3℃　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：Urel=0.5%，k=2",
+            "value": 4
+        },
+        {
+            "label": "分辨率0.001℃；温度波动度：±0.01℃，均匀度≤0.01℃",
+            "value": 1
+        },
+        {
+            "label": "电压MPE:±10%；时间MPE:±0.5ms；直流分压比：10000：1；示波器电压：MPE:±1.0%；时间：MPE:±0.05ms",
+            "value": 1
+        },
+        {
+            "label": "(0.001～100000)Ω 二等",
+            "value": 2
+        },
+        {
+            "label": "压力：Urel=0.06%FS　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "5×10-7",
+            "value": 1
+        },
+        {
+            "label": "DCV：Urel=3×10-5，k=2   DCI：Urel=2×10-4，k=2",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差： 电压：±(0.01%RD+3.8μV)，±(0.01%RD+1.5mV) ；电流：±(0.01%RD+1.5μA) ；电阻：±(0.02%RD+0.02Ω)",
+            "value": 1
+        },
+        {
+            "label": " 级",
+            "value": 1
+        },
+        {
+            "label": "U=0.001mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.30μm，k=2",
+            "value": 1
+        },
+        {
+            "label": "（100-1000）μl",
+            "value": 1
+        },
+        {
+            "label": "定值不确定度：0.10%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "准确度等级3级",
+            "value": 1
+        },
+        {
+            "label": "U=1s,k=2",
+            "value": 1
+        },
+        {
+            "label": "频率 MPE: ±0.1 %，加速度幅值稳定性 MPE: ±0.3 %",
+            "value": 1
+        },
+        {
+            "label": "U=1ppm，k=2",
+            "value": 1
+        },
+        {
+            "label": "峰值波长扩展不确定度：0.3nm(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.07dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "衰减U=0.020dB/km，k=2；距离U=0.8m，k=2；",
+            "value": 1
+        },
+        {
+            "label": "加速度峰值：Urel=1.0 %,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.005%FS",
+            "value": 3
+        },
+        {
+            "label": "Urel=0.05% ，k=2",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±(2μm+3.3×10 -6L)",
+            "value": 1
+        },
+        {
+            "label": "位移：U=0.01%，k=2；时间：U=0.003s，k=2",
+            "value": 1
+        },
+        {
+            "label": "水准仪:S3级",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±(1μm+1×10-5L)",
+            "value": 3
+        },
+        {
+            "label": "MPE：7μm",
+            "value": 1
+        },
+        {
+            "label": "U=0.15mg/L，k=2；Urel=1.0%，k=2",
+            "value": 1
+        },
+        {
+            "label": "速度测量精度0.5%、时间测量精度0.001s",
+            "value": 1
+        },
+        {
+            "label": "U=0.20℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "DCV:U=0.0003mV～0.0003V,k=2;  DCI:U=0.0008μA～0.0040mA,k=2",
+            "value": 1
+        },
+        {
+            "label": "交流电压（0～10）V：U=0.0５Ｖ(k=2)；交流电流（0～20）A：U=0.2A(k=2)",
+            "value": 1
+        },
+        {
+            "label": "电压：（0~250）V,允许误差：±（0.1%+2d）电流：（0~5）A,允许误差：±（1%+0.1A)",
+            "value": 1
+        },
+        {
+            "label": "（10-100）μl",
+            "value": 1
+        },
+        {
+            "label": "（-20～70)℃(10%～90%)RH 0.1℃；±5%",
+            "value": 2
+        },
+        {
+            "label": "Urel=0.02%,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.15mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.006nm，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±7%",
+            "value": 1
+        },
+        {
+            "label": "频率 MPE: ±0.1 %；加速度幅值稳定性 MPE: ±0.3 %",
+            "value": 1
+        },
+        {
+            "label": "U=（0.1-0.4）nm ，k=2",
+            "value": 5
+        },
+        {
+            "label": "U=1.2×10-7.k=2",
+            "value": 2
+        },
+        {
+            "label": "U=(2.0+2L)μm  k=2， L-m",
+            "value": 1
+        },
+        {
+            "label": "拉向MPE:±0.3%，压向MPE:±0.1%",
+            "value": 1
+        },
+        {
+            "label": "U=（0.5~2.3）℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE = ±30%",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：Urel=0.020%，k=2",
+            "value": 1
+        },
+        {
+            "label": "S3级",
+            "value": 1
+        },
+        {
+            "label": "转速测量相对扩展不确定度：Urel=0.01%，k=2",
+            "value": 1
+        },
+        {
+            "label": "任意0.2mm, MPE: 0.003mm;  全量程, MPE: 0.007mm",
+            "value": 1
+        },
+        {
+            "label": "电快速脉冲群测试电压4.0kV,\n浪涌测试电压6.0kV,\n工频磁场测试连续磁场强度330A/m，\n瞬态磁场强度1000A/m,\n脉冲磁场测试1100A/m，\n电压跌落测试幅度0%，40%，70%",
+            "value": 1
+        },
+        {
+            "label": "U=0.06℃，k=2",
+            "value": 2
+        },
+        {
+            "label": "10.0级",
+            "value": 3
+        },
+        {
+            "label": "\"测量不确定度：-5000Pa：U=0.004mA，k=2，-250 0Pa：U=0.013mA，k=2，0Pa：U=0.005mA，k=2，2500Pa：U=0.008mA，k=2，5000Pa：U=0.008mA，k=2",
+            "value": 1
+        },
+        {
+            "label": "0.00001Ω",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：Urel=0.05%，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.03%FS",
+            "value": 1
+        },
+        {
+            "label": "DCV：Urel=3×10-5，k=2; DCI：Urel=5×10-4，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.005℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "波长U=0.4nm(k=2)",
+            "value": 1
+        },
+        {
+            "label": "直线度MPE: 2.0μm",
+            "value": 2
+        },
+        {
+            "label": "10min内输出电压变化不大于0.02%",
+            "value": 1
+        },
+        {
+            "label": "（1000～5000）μL",
+            "value": 3
+        },
+        {
+            "label": "透射比配套误差≤0.2%",
+            "value": 1
+        },
+        {
+            "label": "测量范围（0.1mg~200mg）氮",
+            "value": 1
+        },
+        {
+            "label": "MPE:±5L/min",
+            "value": 1
+        },
+        {
+            "label": "平衡品质等级：G6.3",
+            "value": 1
+        },
+        {
+            "label": "U=0.19μs(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.020,k=2(0.0＜D≤2.0）； U=0.030,k=2(2.0＜D≤4.0）； U=0.040,k=2(4.0＜D≤5.0）",
+            "value": 1
+        },
+        {
+            "label": "U=（0.7～0.9)dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.1L/min（IPX4）MPE：+0.50mm/min（IPX1）",
+            "value": 1
+        },
+        {
+            "label": "\"准确度：±0.25℃稳定度：±0.25℃均匀性：±0.02℃分辨率：0.01℃\"",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±10\"",
+            "value": 1
+        },
+        {
+            "label": "U=0.01ms～0.01s(k=2)",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±2HRA，±4HRBW，±1.5HRC",
+            "value": 3
+        },
+        {
+            "label": "MPE：±0.17%",
+            "value": 1
+        },
+        {
+            "label": "液位：MPE：±0.5mm\n流量：Urel=1%　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.2℃",
+            "value": 4
+        },
+        {
+            "label": "风速MPE：±1.5%读数±0.2%满量程,进风侧静压力准确度等级：0.5级，出风侧静压力准确度等级：0.5级",
+            "value": 1
+        },
+        {
+            "label": "频率相应：-10~10kPa",
+            "value": 1
+        },
+        {
+            "label": "100mV～1000V 0.025%",
+            "value": 1
+        },
+        {
+            "label": "0.25级",
+            "value": 17
+        },
+        {
+            "label": "U=0.02，k=2（D≤1.0）；U=0.03，k=2（1.0＜D≤2.0）",
+            "value": 1
+        },
+        {
+            "label": "(150～200)℃ MPE:±0.20℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.5% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=（0.03～0.30）℃,k=2",
+            "value": 2
+        },
+        {
+            "label": "制取RO水和UP水",
+            "value": 1
+        },
+        {
+            "label": "100N 2级",
+            "value": 1
+        },
+        {
+            "label": "7.5V档~750V档9档调节细度：0.01%",
+            "value": 1
+        },
+        {
+            "label": "U=（0.1-0.4）nm，k=2",
+            "value": 3
+        },
+        {
+            "label": "As：Urel=50%；k=2",
+            "value": 1
+        },
+        {
+            "label": "60℃以下MPE：±0.5℃，60℃以上MPE：±0.5%FS，稳定性：60℃以下±0.2℃，60℃以上±0.2%FS",
+            "value": 2
+        },
+        {
+            "label": "（-20～70)℃；(10%～90%)RH； 0.1℃；±5%",
+            "value": 1
+        },
+        {
+            "label": "MPE:±15%",
+            "value": 1
+        },
+        {
+            "label": "(0-10)m",
+            "value": 1
+        },
+        {
+            "label": "\"MPE：±2.5μm\"",
+            "value": 1
+        },
+        {
+            "label": "φ（1～20）mm，U=0.5μm, k=2 φ（>20～260）mm，U=0.5μm+2.0×10-6L, k=2",
+            "value": 1
+        },
+        {
+            "label": "测量精度：±1km/h",
+            "value": 1
+        },
+        {
+            "label": "能产生符合ISO7637-2中的1/2a/3/5/6/7波形。",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.4%，k=2",
+            "value": 1
+        },
+        {
+            "label": "内部RTC时钟精度：±3ppm；时刻显示日差：±0.1s/d",
+            "value": 1
+        },
+        {
+            "label": "=0.02mL  (=2 )",
+            "value": 2
+        },
+        {
+            "label": "U=0.03°，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.15%,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=4.6%，k=2",
+            "value": 2
+        },
+        {
+            "label": "电阻:0.05%,电压:0.1%",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：U=0°05′，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.020μm",
+            "value": 1
+        },
+        {
+            "label": "U=5″，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.01mm，k=2",
+            "value": 2
+        },
+        {
+            "label": "(0.15～0.6)%",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.2℃",
+            "value": 1
+        },
+        {
+            "label": "符合0.05级",
+            "value": 1
+        },
+        {
+            "label": "DCV:Urel=(2～3)×10-5(k=2),DCI:Urel=(4～6)×10-4(k=2),OHM:Urel=(3～6)×10-4(k=2),ACV:Urel=(5～6)×10-4(k=2),ACI:Urel=(5～6)×10-4(k=2)",
+            "value": 1
+        },
+        {
+            "label": "Urel=1%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=（0.6~0.9）℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "f:30MHz～10000MHz",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度: 小端U=1.0μm, k=2.58；大端:U=1.5μm, k=2.58",
+            "value": 1
+        },
+        {
+            "label": "功率:4kW\n转速:1430r/min\n频率:50Hz",
+            "value": 1
+        },
+        {
+            "label": "(0～10)A",
+            "value": 1
+        },
+        {
+            "label": "0.0001～11.1111 ±(0.1%+0.0001)",
+            "value": 1
+        },
+        {
+            "label": "符合1级",
+            "value": 2
+        },
+        {
+            "label": "MPE：±0.03℃",
+            "value": 1
+        },
+        {
+            "label": "M1",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±(1.5mm+5×10-5D)(D为被测距离)",
+            "value": 2
+        },
+        {
+            "label": "5.10A：U=0.02%（k=2）；10.1A：U=0.1%（k=2）；19.6A：U=0.1%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "239Pu表面发射率3.35E2s-1，U=2.3%，k=2 90Sr-90Y表面发射率3.73E2s-1，U=2.0%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.20μL，k=2",
+            "value": 3
+        },
+        {
+            "label": "因瓦水准标尺：MPE：±0.04mm 普通水准标尺：MPE：±0.5mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.2dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "(0～15)N 0.5%",
+            "value": 1
+        },
+        {
+            "label": "Urel=(0.8%~2.2%)（k=2）",
+            "value": 1
+        },
+        {
+            "label": "2×10-5μS~0.05μS,Urel=0.05%，k=2； 5Ω~20MΩ，＜10Ω：Urel=0.2%，k=2，≥10Ω：Urel=0.05%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=(0.7～0.9)dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.1s/h",
+            "value": 1
+        },
+        {
+            "label": "电压和电流的基本精度：量程的0.2%",
+            "value": 1
+        },
+        {
+            "label": "II 级",
+            "value": 1
+        },
+        {
+            "label": "10mV～1000V 0.01%",
+            "value": 1
+        },
+        {
+            "label": "U=1.0dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "辅助设备耗材",
+            "value": 1
+        },
+        {
+            "label": "MPE:6μm",
+            "value": 1
+        },
+        {
+            "label": "MPE：±2.0mm",
+            "value": 1
+        },
+        {
+            "label": "直线度MPE:3.0μm",
+            "value": 1
+        },
+        {
+            "label": "U=(2.3~2.6)%FS； k=2",
+            "value": 2
+        },
+        {
+            "label": "有效容量（300~400）mL",
+            "value": 1
+        },
+        {
+            "label": "温度:(-20～+40)℃;湿度:(0～100%)RH 温度:±1℃;湿度:±5%",
+            "value": 1
+        },
+        {
+            "label": "电流稳定性0.005%（20min）",
+            "value": 1
+        },
+        {
+            "label": "（100～1000）μL",
+            "value": 1
+        },
+        {
+            "label": "(50~10000)Hz",
+            "value": 1
+        },
+        {
+            "label": "精度1%",
+            "value": 1
+        },
+        {
+            "label": "MPE: ± 10%",
+            "value": 1
+        },
+        {
+            "label": "165mm 0.01mm/m",
+            "value": 1
+        },
+        {
+            "label": "温度波动度0.01℃/30min，扩展不确定度U=0.01℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "指示计±60μm内，MPE:±0.2μm；±90μm内，MPE:±0.25μm",
+            "value": 1
+        },
+        {
+            "label": "缺陷范围：(3.0～5.5)mm",
+            "value": 1
+        },
+        {
+            "label": "U=14ns U=0.05V",
+            "value": 1
+        },
+        {
+            "label": "U=0.01s(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.3dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "分辩率0.01℃  0.1%RH",
+            "value": 1
+        },
+        {
+            "label": "靶线位置偏差：±0.1mm",
+            "value": 1
+        },
+        {
+            "label": "透光率：49.62%，不透光度：50.38%，测量结果的扩展不确定度：U=0.3%,k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.11μL，k=2",
+            "value": 2
+        },
+        {
+            "label": "灵敏度： 10kHz～100 kHz，U=0.7dB(k=2) 100kHz～500kHz，U=0.9dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "分辨力:0.1℃\n精度:±0.1℃\n取样率:50次/s",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：0.02级",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.4μm",
+            "value": 1
+        },
+        {
+            "label": "孔间温差≤0.05℃",
+            "value": 2
+        },
+        {
+            "label": "5000V-5000MΩ",
+            "value": 1
+        },
+        {
+            "label": "磁场1nT～20mT ±5%",
+            "value": 1
+        },
+        {
+            "label": "U=（1.0~4.0）℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.11%,k=2",
+            "value": 2
+        },
+        {
+            "label": "MPE: ±0.1%FS/MPE: ±0.1%FS",
+            "value": 1
+        },
+        {
+            "label": "DCV:±(0.0050%*读数+0.0035%*量程),ACV:±(0.05%*读数+0.02%*量程),ACI:±(0.15%*读数+0.040%*量程),DCI:±(0.12%*读数+0.010%*量程)",
+            "value": 2
+        },
+        {
+            "label": "力值MPE：±0.01%",
+            "value": 1
+        },
+        {
+            "label": "温度：MPE：±0.1℃；相对湿度：MPE：±1.0% ；露点： MPE：±0.2℃",
+            "value": 1
+        },
+        {
+            "label": "测量范围：0g-1000g",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：Urel=0.1%，k=2",
+            "value": 1
+        },
+        {
+            "label": "扩展不确定度U=0.001mm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "(0～50)A 稳定度：0.005%/min",
+            "value": 1
+        },
+        {
+            "label": "（20～200）μL",
+            "value": 1
+        },
+        {
+            "label": "湿度MPE:±1%RH",
+            "value": 1
+        },
+        {
+            "label": "电压MPE:±0.035%；电流MPE:±0.045%；功率MPE:±0.055%",
+            "value": 1
+        },
+        {
+            "label": "电能Urel=0.012%,k=2",
+            "value": 1
+        },
+        {
+            "label": "波长254nm、365nm可见光",
+            "value": 1
+        },
+        {
+            "label": "照度Urel=2.0%,k=2;亮度Urel=2.5%,k=2",
+            "value": 1
+        },
+        {
+            "label": "温度：U=0.1℃,k=2；湿度：U=（0.5~0.8）%RH,k=2；",
+            "value": 2
+        },
+        {
+            "label": "U=0.30%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "平面度纵向MPE: ±0.4μm;  平面度横向MPE: ±0.15μm",
+            "value": 1
+        },
+        {
+            "label": "U=2 ℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "2.5×10-5FS",
+            "value": 1
+        },
+        {
+            "label": "（300～1200）℃ 二等",
+            "value": 1
+        },
+        {
+            "label": "MPE:±6%FS",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.5*10-6Ω，k=2",
+            "value": 1
+        },
+        {
+            "label": "分度值误差MPE:  (1±0.2)格",
+            "value": 1
+        },
+        {
+            "label": "DCV:Urel=(2～3)×10-5(k=2),DCI:Urel=(4～6)×10-4(k=2),OHM:Urel=(3～6)×10-4(k=2),ACV:Urel=(5～6)×10-4(k=2),ACI:Urel=5×10-4(k=2)",
+            "value": 2
+        },
+        {
+            "label": "测量不确定度：Urel=0.003%，k=2",
+            "value": 1
+        },
+        {
+            "label": "输出频率 MPE: ±1×10-5；频率测量 MPE: ±2×10-5",
+            "value": 1
+        },
+        {
+            "label": "各通道流量Urel=0.42%，k=2； 稀释引入Urel=0.6%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.05%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "(0.001～100000)Ω 0.01级",
+            "value": 1
+        },
+        {
+            "label": "（0-30）mm",
+            "value": 1
+        },
+        {
+            "label": "温度稳定度优于0.2℃；最大偏差小于0.5℃",
+            "value": 1
+        },
+        {
+            "label": "声压级(电信号):U=0.3dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "10μLMPE：±8.0%",
+            "value": 1
+        },
+        {
+            "label": "温度波动度：MPE：±0.1℃，相对湿度波动度：MPE：±2.0%；",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.15mm",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2°",
+            "value": 1
+        },
+        {
+            "label": "稳定性：±0.005℃@-40℃（乙醇）±0.005℃@25℃（水）±0.007℃@150℃（5012硅油）均匀性：±0.007℃@-40℃（乙醇）±0.007℃@25℃（水）±0.010℃@150℃（5012硅油）",
+            "value": 1
+        },
+        {
+            "label": "加热管内径约40mm，最高均匀温场中心与炉子几何中心沿轴线上偏离不大于10mm。在均匀温场长度不小于60mm，半径为14mm范围内，任意两点间温场差≤0.5℃。",
+            "value": 1
+        },
+        {
+            "label": "U=0.9dB(k=2)",
+            "value": 2
+        },
+        {
+            "label": "准确度等级：2级",
+            "value": 1
+        },
+        {
+            "label": "(0～500)MΩ 10.0级",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.02%",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.2%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "读数能力（分辨率）：0.01s",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：",
+            "value": 2
+        },
+        {
+            "label": "U=0.05dB（k=2）",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.0%（k=2）",
+            "value": 2
+        },
+        {
+            "label": "电压Urel=0.8%,k=2;电流Urel=0.8%,k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1×10-10",
+            "value": 1
+        },
+        {
+            "label": "\"高压范围：（40~320）kV,管电流：（0.1~20）mA导轨5m，定位精度：±1mm。\"",
+            "value": 1
+        },
+        {
+            "label": "1000μLMPE：±1.0%",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差±2%RH",
+            "value": 2
+        },
+        {
+            "label": " 级1、20 kg秤量点：重复性扩展不确定度：U=0.06 g（k=2）2、50 kg秤量点：重复性扩展不确定度：U=0.06 g（k=2）",
+            "value": 1
+        },
+        {
+            "label": "参考点: Urel=0.5% (k =2); 通频带: Urel=1.0% (k =2)",
+            "value": 1
+        },
+        {
+            "label": "工作面平面度MPE: 0.4μm",
+            "value": 2
+        },
+        {
+            "label": "MPE=0.02°",
+            "value": 1
+        },
+        {
+            "label": "MPE：±2℃,±3％RH（＞75％RH），±5％RH（≤75％RH",
+            "value": 1
+        },
+        {
+            "label": "照度： MPE：±8%；色温： MPE：±100K",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1次/min",
+            "value": 1
+        },
+        {
+            "label": "(0～ 500)MΩ 10级",
+            "value": 1
+        },
+        {
+            "label": "深度U=0.1mm(k=2)；水平U=2mm(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.2%(DCV)",
+            "value": 1
+        },
+        {
+            "label": "(14～25)℃ 0.05℃",
+            "value": 1
+        },
+        {
+            "label": "电压输出24V/12V/5V",
+            "value": 1
+        },
+        {
+            "label": "U=0.2mK,k=2",
+            "value": 1
+        },
+        {
+            "label": "准确度0.05%",
+            "value": 1
+        },
+        {
+            "label": "分米刻度尺MPE: ±(0.5μm+1×10-5L)   毫米刻度尺MPE: ±(0.6μm+5×10-6L)  微米刻度尺MPE: ±60μm范围内±0.20μm; ±90μm范围内±0.25μm",
+            "value": 1
+        },
+        {
+            "label": "（300～1200)℃ 一等",
+            "value": 1
+        },
+        {
+            "label": "电压测量不确定度：Urel=0.1%，k=2；电流测量不确定度：Urel=0.3%，k=2",
+            "value": 2
+        },
+        {
+            "label": "U=（0.4～0.6）℃，k=2",
+            "value": 2
+        },
+        {
+            "label": "频率：Urel=1.2x10-7，k=2，电压：Urel=1.3%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.015mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.010℃,k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.8%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "(-100～300)℃ (230～1600)℃  (0～100)%RH ±0.05%F.S(温度） ≤±1.5%RH（湿度）",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.5%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.1dB（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE:±(0.5-1.0)%",
+            "value": 1
+        },
+        {
+            "label": "温度 MPE：±2℃ 气压 MPE:±5%",
+            "value": 1
+        },
+        {
+            "label": "准确度等级为II级",
+            "value": 1
+        },
+        {
+            "label": "M1级",
+            "value": 1
+        },
+        {
+            "label": "参考点160Hz 10 m/s2 Urel=0.5%，k=2；　通频带（10～5k）Hz Urel=1.0%，k=2",
+            "value": 1
+        },
+        {
+            "label": "测试频率9kHz-3GHz",
+            "value": 1
+        },
+        {
+            "label": "U=0.003°(k=3)",
+            "value": 1
+        },
+        {
+            "label": "Urel=10% （k=2）",
+            "value": 1
+        },
+        {
+            "label": "Urel=2%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "ACV:Urel=2×10-5～5×10-4(k=2);ACI:Urel=5×10-5～7×10-5(k=2)",
+            "value": 2
+        },
+        {
+            "label": "U=0.0005°C,k=2",
+            "value": 2
+        },
+        {
+            "label": "U=0.3V，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=3.7% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "(380～1095)nm 0.005nm",
+            "value": 1
+        },
+        {
+            "label": "DCV:Urel=(1.5～10)×10-6(k=2);DCI:Urel=(0.5～10)×10-5(k=2);OHM:Urel=(0.2～60)×10-5(k=2);ACV:Urel=(0.3～20)×10-4(k=2);ACI:Urel=(2～5)×10-4(k=2)",
+            "value": 2
+        },
+        {
+            "label": "MPE=±10.0ml",
+            "value": 1
+        },
+        {
+            "label": "0.01%",
+            "value": 1
+        },
+        {
+            "label": "U=0.02mm(k=2)",
+            "value": 3
+        },
+        {
+            "label": "MPE：±0.15 mm",
+            "value": 2
+        },
+        {
+            "label": "5000A/75mV 0.5%",
+            "value": 1
+        },
+        {
+            "label": "复现U=1.6mK(k=2)",
+            "value": 1
+        },
+        {
+            "label": "0.04%",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.1kPa",
+            "value": 1
+        },
+        {
+            "label": "±3%RH",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.05%，k=2",
+            "value": 1
+        },
+        {
+            "label": "DJ07级",
+            "value": 1
+        },
+        {
+            "label": "U=（1.0～9）A(k=2)",
+            "value": 1
+        },
+        {
+            "label": "参考点Urel=0.5%，k=2；通频带Urel=1.0%，k=2",
+            "value": 1
+        },
+        {
+            "label": "阻抗：50Ω，输入功率：不小于20W，频点至少应该覆盖26.5 MHz, 27.5 MHz,28.5 MHz,29.5 MHz,71 MHz,77 MHz,83.75 MHz,145 MHz，155 MHz，151 MHz,166 MHz，174 MHz，190 MHz，223 MHz，350 MHz，370MHz-2.7GHz，1GHz-6GHz",
+            "value": 1
+        },
+        {
+            "label": "风速MPE：±1.5%读数±0.2%满量程；吸气、排气温度MPE:±0.1℃；吸气压力准确度等级：0.5级；排气压力准确度等级：0.5级。",
+            "value": 1
+        },
+        {
+            "label": "（0～1000）V；（0～50）A",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.5% ( k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=1.0μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "M1等级",
+            "value": 4
+        },
+        {
+            "label": "U=（0.3～1.6）A(k=2)",
+            "value": 1
+        },
+        {
+            "label": "OHM:Urel=0.07%～1%(k=2),DCV:Urel=0.5%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.4dB，k=2",
+            "value": 1
+        },
+        {
+            "label": "发生气体不确定度：0.1mg/L时，Urel≤4.5%（k=2）；0.4mg/L时，Urel≤2.3%（k=2）；0.6mg/L时，Urel≤2.3%（k=2）。 稳定性：0.1mg时≤2%；0.4mg时≤1%；0.6mg时≤1%。",
+            "value": 1
+        },
+        {
+            "label": "稳定度:±0.010℃/10min，孔间差:±0.010℃",
+            "value": 1
+        },
+        {
+            "label": "电阻准确度：0.0032%",
+            "value": 1
+        },
+        {
+            "label": "冲击范围：20g-10000g，脉宽：最大脉宽不小于3ms，参考传感器灵敏度：0.5nV/s",
+            "value": 1
+        },
+        {
+            "label": "MPE:±3.0 ml",
+            "value": 1
+        },
+        {
+            "label": "(20～2000)mT 0.5级",
+            "value": 1
+        },
+        {
+            "label": "U=1.2dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "0.001S级",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.7%,k=2",
+            "value": 1
+        },
+        {
+            "label": "10000A/75mV 1级",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±2'",
+            "value": 1
+        },
+        {
+            "label": "(0～110)kPa",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：0.05级，分辨力：0.001kPa",
+            "value": 1
+        },
+        {
+            "label": "φ5mm，高3mm纯铝柱36个",
+            "value": 1
+        },
+        {
+            "label": "U=0.02A(k=2)",
+            "value": 1
+        },
+        {
+            "label": "开启压力:1.72MPa",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.0002",
+            "value": 1
+        },
+        {
+            "label": "WS1级/U=0.2dB（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.40nm，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=5.0%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "(0~100)mV/V,Ur≤0.0025%",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.02（D≤2.0）；±1%（2.0＜D≤4.0）",
+            "value": 1
+        },
+        {
+            "label": "厚度U=0.002mm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "Urel=3.0% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "精度：6‘’",
+            "value": 1
+        },
+        {
+            "label": "准确度级别:1.0级",
+            "value": 1
+        },
+        {
+            "label": "U=0.3dB",
+            "value": 1
+        },
+        {
+            "label": "(5+5L)μm",
+            "value": 1
+        },
+        {
+            "label": "MPE:±7×10-9",
+            "value": 1
+        },
+        {
+            "label": "U=0.18mK,k=2",
+            "value": 1
+        },
+        {
+            "label": "\"MPE：±0.001g/mL\"",
+            "value": 1
+        },
+        {
+            "label": "电压：U=0.0010V,k=2；电流U=0.0005A~0.0020A,k=2",
+            "value": 1
+        },
+        {
+            "label": "0.5kVA ±1%",
+            "value": 1
+        },
+        {
+            "label": "(0～500)mW ±2%",
+            "value": 1
+        },
+        {
+            "label": "功率： Urel=2% ( k=2)；漏电流： Urel=1% ( k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.5μm,k=2",
+            "value": 1
+        },
+        {
+            "label": "(0～30)mm 0级",
+            "value": 1
+        },
+        {
+            "label": "(0～500)mm",
+            "value": 2
+        },
+        {
+            "label": "分辨率：0.001℃；波动度：±0.01℃",
+            "value": 1
+        },
+        {
+            "label": "M2等级",
+            "value": 1
+        },
+        {
+            "label": "\"初装活度800Ci1m处空气比释动能率大于70mGy/min定位精度：小于1.0mm\"",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±2‘",
+            "value": 1
+        },
+        {
+            "label": "基波信号频率MPE：±1%；谐波信号频率MPE：±2%；电压幅度MPE：±1.5%；失真度MPE：±0.5%~±6%",
+            "value": 1
+        },
+        {
+            "label": "光阑外径240mm，内径15mm、20mm、25mm、30mm、35mm、40mm、45mm、50mm、60mm、70mm、80mm、90mm、100mm、110mm、120mm",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.4%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "温度：Urel=0.15℃ (k=2 ) ； 相对湿度：Urel=1.4%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "O2 测量 ±0.2 Vol. % CO 测量 (H2 补偿) ±10 ppm 或 ±10% 测量值 (0 ~ 200 ppm) ±20 ppm 或 ±5% 测量值 (201 ~ 2,000 ppm) ±10% 测量值(2,001 ~ 10,000 ppm) NO 测量 ±5 ppm (0 ~ 99 ppm) ±5% 测量值 (> 100 ppm) SO2 测量 ±5 ppm (0 ~ 100 ppm) ±5% 测量值(其余量程)",
+            "value": 1
+        },
+        {
+            "label": "示值误差为-1.5mm",
+            "value": 1
+        },
+        {
+            "label": "(1～2000)s ±(0.05+T×2×10-5)s",
+            "value": 1
+        },
+        {
+            "label": "示值误差：±2.0%",
+            "value": 1
+        },
+        {
+            "label": "稳定性：±0.003℃/10min，均匀性：±0.003℃",
+            "value": 1
+        },
+        {
+            "label": "1Hz～1000MHz 1Hz-10MHz",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.0%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "3MΩ~99MΩ:±(3%+5字) ;100MΩ~2000MΩ:±(5%+5字)",
+            "value": 1
+        },
+        {
+            "label": "分度0.01℃，一等",
+            "value": 1
+        },
+        {
+            "label": "电压测量相对扩展不确定度：Urel=0.1%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE=1%",
+            "value": 1
+        },
+        {
+            "label": "静态5ppm(5μm/m);动态10ppm(10μm/m)；坐标重复性优于2.5ppm",
+            "value": 1
+        },
+        {
+            "label": "温度：U=0.2℃,k=2;湿度：U=2%RH,k=2",
+            "value": 6
+        },
+        {
+            "label": "DCV:±(0.0050%*读数+0.0035%*量程),ACV:±(0.06%*读数+0.04%*量程),ACI:±(0.15%*读数+0.06%*量程),DCI:±(0.12%*读数+0.02%*量程)",
+            "value": 1
+        },
+        {
+            "label": "11×10Ω ;11×1Ω ;11×0.1Ω 0.01%",
+            "value": 1
+        },
+        {
+            "label": "U=1×10-6，k=2",
+            "value": 1
+        },
+        {
+            "label": "长度测量不确定度：U=0.2μm+5×10-7L, k=2",
+            "value": 1
+        },
+        {
+            "label": "(20～140)dB 0.05dB",
+            "value": 1
+        },
+        {
+            "label": "\"测力准确度等级：0.3级，位移测量不确定度：=0.008mm，=2\"",
+            "value": 1
+        },
+        {
+            "label": "定位精度：±0.1mm",
+            "value": 1
+        },
+        {
+            "label": "加速度幅值校准结果不确定度：（5Hz-5000Hz)时U=1.5%（k=2）; （5000Hz-10000Hz时U=3.5%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.2%/MPE:±0.2%",
+            "value": 1
+        },
+        {
+            "label": "(0.01～100)% ;5Hz～200kHz (3～5)%",
+            "value": 1
+        },
+        {
+            "label": "U=0.013V(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.005mm(k=2),U=0.6g(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.4℃(k=2)",
+            "value": 2
+        },
+        {
+            "label": "温度：U=0.10℃ (k=2 ) ； 相对湿度：U=1.4%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "透射比约为84%，71%，58%，52%，45%",
+            "value": 1
+        },
+        {
+            "label": "MPE:±1dB",
+            "value": 1
+        },
+        {
+            "label": "直线度MPE: 1.0μm",
+            "value": 1
+        },
+        {
+            "label": "U=3%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.20″，k=2",
+            "value": 1
+        },
+        {
+            "label": "电压：Urel=1.4%（k=2）；电阻：Urel=0.8%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=0.07kV(k=2)",
+            "value": 1
+        },
+        {
+            "label": "相关色温：U=14K（k=2）；色品坐标：U=0.0015（k=2）；总光通量：Urel=1.5%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.4% (k=2)",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.3%（k=2）",
+            "value": 2
+        },
+        {
+            "label": "6位半",
+            "value": 1
+        },
+        {
+            "label": "MPE：±20%",
+            "value": 2
+        },
+        {
+            "label": "U=0.6nm,k=2",
+            "value": 1
+        },
+        {
+            "label": "(0～200)mm MPE:±0.1mm",
+            "value": 1
+        },
+        {
+            "label": "分辩率0.1℃  1%RH",
+            "value": 1
+        },
+        {
+            "label": "U=0.02V，k=2 ；U=0.0002A，k=2； U=0.1W，k=2",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度:U=0.03μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "15/100 MPE:±2.0μm\n30/100 MPE:±4.0μm\n60/100 MPE:±8.0μm",
+            "value": 1
+        },
+        {
+            "label": "U=0.5mK,k=2",
+            "value": 1
+        },
+        {
+            "label": "准确度等级不低于0.15级\n重复性不大于0.075%",
+            "value": 1
+        },
+        {
+            "label": "精度：0.02mm",
+            "value": 1
+        },
+        {
+            "label": "失真度相对误差MPE:±5%",
+            "value": 1
+        },
+        {
+            "label": "MPE:-17%～+12%",
+            "value": 1
+        },
+        {
+            "label": "Tmax＝300℃",
+            "value": 1
+        },
+        {
+            "label": "Urel=7.2%，k=2",
+            "value": 3
+        },
+        {
+            "label": "分辨率:1min",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.15%(＞0.3mm)；MPE：±0.5μm(≤0.3mm)",
+            "value": 1
+        },
+        {
+            "label": "(0～330)ml",
+            "value": 2
+        },
+        {
+            "label": "U=0.10dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.001%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.12%(A) U=0.02%(Timer)",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：Urel=0.38%，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±2.5μm",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.5s（即日差）",
+            "value": 1
+        },
+        {
+            "label": "U=2.5℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：U=0.002mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "分度值误差:MPE:±标称分度值的6%",
+            "value": 1
+        },
+        {
+            "label": "电压可调范围（40-150）kV;管电流范围：10mA-630mA允差：±5%；分辨率36LP/cm",
+            "value": 1
+        },
+        {
+            "label": "U=0.15kV(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=0.3dB(k=2)符合CISPR16-1-2的要求，插入损耗小于0.5dB",
+            "value": 1
+        },
+        {
+            "label": "Urel=2.2%,k=2",
+            "value": 1
+        },
+        {
+            "label": "发光强度不确定度：4%，轴角示值误差：±4′",
+            "value": 1
+        },
+        {
+            "label": "\"温度范围：RT+15℃-90℃显示精度：±0.3℃均匀度：±2.0℃\"",
+            "value": 1
+        },
+        {
+            "label": "DCV：±1000V  ACV：0～1000V",
+            "value": 1
+        },
+        {
+            "label": "（-45～+150)℃;(10～98)%RH ±1.0%RH(波动度）",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.2×10-7(k=2)",
+            "value": 1
+        },
+        {
+            "label": "波形失真度:＜5%",
+            "value": 1
+        },
+        {
+            "label": "（0.5～10.0）mm,MPE:±0.01mm;（15.0～75.0）mm,MPE:±0.02mm;（100.0～200.0）mm,MPE:±0.05mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.001mg,k=2",
+            "value": 1
+        },
+        {
+            "label": "示值误差 ：0.02mm",
+            "value": 1
+        },
+        {
+            "label": "采样流量MPE:±2.0%；气溶胶发生器转速MPE:±50r/min;蠕动泵流量MPE:±5%。",
+            "value": 1
+        },
+        {
+            "label": "校准夹具尺寸Φ150mm×120mm，重量3.2kg",
+            "value": 1
+        },
+        {
+            "label": "III级",
+            "value": 1
+        },
+        {
+            "label": "U=0.8℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：U=0.0002mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.3 dB/MPE：±0.3 dB",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：高压±0.05%FS;低压±0.05%FS;流量±0.8%FS",
+            "value": 1
+        },
+        {
+            "label": "电压变化：0-100%可调同步角度：（0-360）°，1°步进设置； 输出电压MPE:±10%",
+            "value": 1
+        },
+        {
+            "label": "电流：Urel=3.3%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.03kV（k=2），U=（0.03~0.5）mA（k=2）",
+            "value": 1
+        },
+        {
+            "label": "最大输出功率：210VA;最大输出电压：14Vrms； 最大输出电流：7.5Arms≤5KHz； 频率范围：20Hz-10KHz。",
+            "value": 1
+        },
+        {
+            "label": "平面度MPE:0.1μm; 平行度MPE:0.8μm",
+            "value": 1
+        },
+        {
+            "label": "总光通量Urel=2%，k=2；相关色温U=30K， k=2",
+            "value": 1
+        },
+        {
+            "label": "DCV:Urel=(2～3)×10-5(k=2),DCI:Urel=(4～5)×10-4(k=2),OHM:Urel=(3～6)×10-4(k=2),ACV:Urel=(5～7)×10-4(k=2),ACI:Urel=(5～6)×10-4(k=2)",
+            "value": 1
+        },
+        {
+            "label": "GAIN: Urel=3.4%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "全量程范围MPE: ±0.02mm/m; 量程中点±1mm/m范围MPE: ±0.01mm/m",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.05%",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.15℃",
+            "value": 1
+        },
+        {
+            "label": "U1=0.01mm（k=2）；U2=0.03mm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.01mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.1%(V) U=0.2%(A)",
+            "value": 1
+        },
+        {
+            "label": "1000kg秤量点重复性：1.9 g（U=1.4g， k=2 ）；2000kg秤量点重复性：6.8g（U=2.4g， k=2）。 1000kg秤量点偏载误差：14.0 g（U=4.1g， k=2 ）；2000kg秤量点偏载误差：28.0 g（U=13.8g， k=2 ）。1000kg秤量点局部示值误差：0.0 g（U=4.1g， k=2 ） ；2000kg秤量点局部示值误差：0.0 g（U=13.8g， k=2 ）。",
+            "value": 1
+        },
+        {
+            "label": "U=0.010nm，k=2",
+            "value": 1
+        },
+        {
+            "label": "（&minus;20～70)℃：±0.1℃；\n(10%～90%)RH：±5%",
+            "value": 1
+        },
+        {
+            "label": "MPE：±1%；±500r/min",
+            "value": 1
+        },
+        {
+            "label": "响应时间10μs",
+            "value": 1
+        },
+        {
+            "label": "U=3×10-8s，k=2",
+            "value": 1
+        },
+        {
+            "label": "DCV:Urel=0.005%(k=2),DCI:Urel=0.03%(k=2),OHM:Urel=0.005%(k=2),ACV:Urel=0.02%(k=2),ACI:Urel=0.03%(k=2)",
+            "value": 1
+        },
+        {
+            "label": "开启压力：1.72MPa",
+            "value": 1
+        },
+        {
+            "label": "分辨率：0.1℃ 恒温波动度:±1℃\"",
+            "value": 1
+        },
+        {
+            "label": "Urel=8.2%，k=2",
+            "value": 1
+        },
+        {
+            "label": "0.5mm以上量程U=1.0μm，k=2；0.5mm以下量程U=0.3μm，k=2",
+            "value": 1
+        },
+        {
+            "label": "0.02级/0.1级",
+            "value": 1
+        },
+        {
+            "label": "MPE： 环规（＞10mm）中径： ±(2.5μm+5×10-6L)    环规（2.5mm  ～10mm）中径： ±(2.5μm+5×10-6L)    塞规（＞1mm）中径： ±(2.5μm+5×10-6L)",
+            "value": 1
+        },
+        {
+            "label": "U=0.20℃　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.05℃",
+            "value": 1
+        },
+        {
+            "label": "钢筋测量MPE: ±0.4mm;",
+            "value": 1
+        },
+        {
+            "label": "准确等级：0.3级",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：Urel=2.0%，k=2",
+            "value": 1
+        },
+        {
+            "label": "分度值为0.1μm档位，MPE:±0.10μm；其余档位MPE: ±1%(|si|+l）μm",
+            "value": 1
+        },
+        {
+            "label": "灵敏度（k=2）：Urel=0.5%（参考点160Hz、100m/s)，Urel=1.0%（10Hz～5kHz）",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.05s（时间间隔10s）；最大允许误差：±0.07s（时间间隔10min）；最大允许误差：±0.10s（时间间隔1h）",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.03s/d",
+            "value": 1
+        },
+        {
+            "label": "电能Urel=0.012%，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=1.8%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=(0.01～0.03)mm(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±4%",
+            "value": 1
+        },
+        {
+            "label": "能量：（0.170～0.425）E",
+            "value": 1
+        },
+        {
+            "label": "（1～18）GHz",
+            "value": 1
+        },
+        {
+            "label": "稳定度≤0.2%",
+            "value": 1
+        },
+        {
+            "label": "直流电压：Urel=2×10-5-3×10-5，k=2,直流电源：Urel=2×10-4-5×10-4，k=2,直流电阻：Urel=1×10-4-5×10-4，k=2，交流电压：Urel=3×10-4-6×10-4，k=2,直流电流：Urel=5×10-4，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE：±0.1",
+            "value": 1
+        },
+        {
+            "label": "U=(0.9~3.6)℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "频率准确度:2.0×10-5;电压MPE:±1%",
+            "value": 1
+        },
+        {
+            "label": "6MHz 5×E-6",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.04mm",
+            "value": 1
+        },
+        {
+            "label": "铂电阻U=0.10℃，k=2；湿度传感器U=2.0%RH，k=2",
+            "value": 1
+        },
+        {
+            "label": "温度：±1℃   湿度：±5%RH",
+            "value": 1
+        },
+        {
+            "label": "U=35mg，k=2",
+            "value": 1
+        },
+        {
+            "label": "电压1V：U=0.001V,k=2；电流1A：U=0.0002A,k=2",
+            "value": 1
+        },
+        {
+            "label": "电压：U=0.03%（k=2）电流：U=0.08%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "温度：U=0.1℃，k=2；湿度：U=2%RH，k=2；CO2(0~2000)ppm:U=40ppm，k=2，CO2(2000~10000)ppm:U=200ppm，k=2；大气压：U=0.2hPa，k=2",
+            "value": 1
+        },
+        {
+            "label": "0.1μm～10.0μm",
+            "value": 1
+        },
+        {
+            "label": "\"准确度：±0.5℃（35-200）℃内，±1.0℃（200-400）℃。均匀性：±0.3℃（35-100）℃；±0.6℃（100-200）℃；           ±0.9℃（200-300）℃；±1.4℃（300-400）℃\"",
+            "value": 1
+        },
+        {
+            "label": "U=0.0005mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "\"流量：(10～150) L/min，MPE：±1%\"",
+            "value": 1
+        },
+        {
+            "label": "±0.2%",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±2 hPa",
+            "value": 1
+        },
+        {
+            "label": "（0～100）℃时MPE=±0.3℃，（0～400）℃时MPE=±1℃",
+            "value": 1
+        },
+        {
+            "label": "磁场：U=0.4μT(5Hz~12Hz)(k=2)         U=1.5%～2.0%(>12Hz)(k=2)电场：U=（0.3~0.6）dB(k=2)",
+            "value": 1
+        },
+        {
+            "label": "U=1.0g,k=2",
+            "value": 1
+        },
+        {
+            "label": "10kVA三进单出",
+            "value": 1
+        },
+        {
+            "label": "频率准确度:2.0×10-7,电平MPE:±1.0dB",
+            "value": 1
+        },
+        {
+            "label": "(0-1500)mm",
+            "value": 1
+        },
+        {
+            "label": "电压：U=0.05V~0.20V,k=2;电流：U=0.05mA~0.020A,k=2",
+            "value": 1
+        },
+        {
+            "label": "最大允许误：±1%kN",
+            "value": 1
+        },
+        {
+            "label": "准确度等级为3等量块",
+            "value": 1
+        },
+        {
+            "label": "U=(0.2～0.3)V，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE= ±2cm",
+            "value": 1
+        },
+        {
+            "label": "工作区域最大温差≤ 0.01℃",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±20nm",
+            "value": 1
+        },
+        {
+            "label": "电压MPE:±(0.4%读数+0.1%量程),电流MPE:±(0.4%读数+0.1%量程)",
+            "value": 1
+        },
+        {
+            "label": "输出电压测量不确定度：Urel=1%，k=2；计时器测量不确定度：U=0.8s，k=2",
+            "value": 1
+        },
+        {
+            "label": "发射率＞0.995均匀性0.1℃稳定性2.4℃/10min",
+            "value": 1
+        },
+        {
+            "label": "电压：Urel=0.3%;k=2电流Urel=0.5%;k=2频率：Urel=0.02Hz；k=2功率因数：U=0.02；k=2</i></sub>",
+            "value": 1
+        },
+        {
+            "label": "(1～4)MHz ±0.1mm",
+            "value": 1
+        },
+        {
+            "label": "水平温场≤0.01℃;垂直温场≤0.01℃。",
+            "value": 1
+        },
+        {
+            "label": "U=2×10-7 （k=2）",
+            "value": 1
+        },
+        {
+            "label": "(0～200)mm",
+            "value": 1
+        },
+        {
+            "label": "U=0.01MPa，k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.2℃　　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：E2",
+            "value": 1
+        },
+        {
+            "label": "UR=0.003mg，k=2；UE=0.004mg，k=2；US=0.004mg，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±0.04 mm",
+            "value": 1
+        },
+        {
+            "label": "500g 0.01g",
+            "value": 1
+        },
+        {
+            "label": "U=0.003mm(k=2)",
+            "value": 1
+        },
+        {
+            "label": "Urel=3.8%～2.1%，k=2",
+            "value": 1
+        },
+        {
+            "label": "OHM:100Ω～100GΩ  DCV:1V～5000V",
+            "value": 1
+        },
+        {
+            "label": "U=0.2μm（k=2）",
+            "value": 1
+        },
+        {
+            "label": "直径:12mm\n长度:80mm",
+            "value": 1
+        },
+        {
+            "label": "钢线线径误差＜0.13mm。碳钢阶梯厚度误差＜0.25mm。\n模拟物板厚度误差0.36mm。PVC板厚度误差-0.27mm\n尼龙6板厚度误差0.35mm",
+            "value": 1
+        },
+        {
+            "label": "U=1.7 dB(k=2)",
+            "value": 2
+        },
+        {
+            "label": "Urel=6.1%　(k=2)",
+            "value": 1
+        },
+        {
+            "label": "电压、电流 Urel=0.05%;k=2 功率：Urel=0.1%；k=2  功率因数：Urel=0.05%；k=2</i>",
+            "value": 1
+        },
+        {
+            "label": "K=0.997",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.050mm",
+            "value": 1
+        },
+        {
+            "label": "直线度MPE:1.5μm；垂直度MPE:1.5μm",
+            "value": 1
+        },
+        {
+            "label": "U=0.04kPa，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE: ±(1% of reading +30V)",
+            "value": 1
+        },
+        {
+            "label": "分度值：0.01s",
+            "value": 1
+        },
+        {
+            "label": "容量：0.1cc~8cc",
+            "value": 1
+        },
+        {
+            "label": "频率准确度:2.0×10-7，电平MPE:±0.48dB",
+            "value": 1
+        },
+        {
+            "label": "最大允许误差：±0.20mm",
+            "value": 1
+        },
+        {
+            "label": "U=1.5 dB（k=3）/U=1.5 dB（k=3）",
+            "value": 1
+        },
+        {
+            "label": "U=0.5%，k=2",
+            "value": 1
+        },
+        {
+            "label": "\"电量准确度：0.01%温度测量范围：-70℃-300℃湿度测量范围：10%RH~99%RH\"",
+            "value": 1
+        },
+        {
+            "label": "输入电压：380V输出电压：（0~60）V输出电流：（0~200）A",
+            "value": 1
+        },
+        {
+            "label": "U=0.3g，k=2",
+            "value": 1
+        },
+        {
+            "label": "重复性:UR=1mg，k=2； 局部示值误差：US=3mg，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.02mm/MPE:±0.02mm",
+            "value": 1
+        },
+        {
+            "label": "管电压：Urel= 1.0%（k= 2）；曝光时间：U=0.10ms(k=2)",
+            "value": 1
+        },
+        {
+            "label": "MPE：±3%或±0.015m/s",
+            "value": 1
+        },
+        {
+            "label": "N值：51.1%",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度:U=0.06μm, k=2",
+            "value": 1
+        },
+        {
+            "label": "U=0.01℃，k=2.",
+            "value": 1
+        },
+        {
+            "label": "Urel=0.12%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "Urel=15%，k=2",
+            "value": 1
+        },
+        {
+            "label": "(-0.1～0.5)MPa 1.5级",
+            "value": 1
+        },
+        {
+            "label": "MPE:±2℃或2%；热灵敏度:0.075℃",
+            "value": 1
+        },
+        {
+            "label": "±3%",
+            "value": 1
+        },
+        {
+            "label": "(5--50)kN 符合0.3级",
+            "value": 1
+        },
+        {
+            "label": "10ml MPE：±0.20ml，50ml MPE：±0.50ml",
+            "value": 1
+        },
+        {
+            "label": "声压级稳定度 (10～500)Hz: MPE:±0.2dB; (500～1000)Hz: MPE:±0.1dB",
+            "value": 1
+        },
+        {
+            "label": "Urel=1%,k=2",
+            "value": 1
+        },
+        {
+            "label": "测量不确定度：专用厚度块：U=0.02 mm，k=2专用塞尺：U=0.02 mm，k=2专用通止规：U=0.005 mm，k=2",
+            "value": 1
+        },
+        {
+            "label": "MPE:±0.006mm",
+            "value": 1
+        },
+        {
+            "label": "发光强度不确定度：Urel=6%，k=2",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.8×10-4，k=2",
+            "value": 1
+        },
+        {
+            "label": "风量MPE:（读数的±3%±10）m3/h;风速MPE：（读数的±3%±0.05）m/s;压差MPE：（读数的±0.25%±1）Pa；温湿度MPE：±0.5℃/±3%RH（10~90）%RH",
+            "value": 1
+        },
+        {
+            "label": "符合A级标准",
+            "value": 1
+        },
+        {
+            "label": "Urel=1.4%（k=2）",
+            "value": 1
+        },
+        {
+            "label": "U=（0.4~0.5）℃，k=2",
+            "value": 1
+        },
+        {
+            "label": "0.001级",
+            "value": 1
+        },
+        {
+            "label": "分度值：0.01mm",
+            "value": 1
+        },
+        {
+            "label": "级",
+            "value": 1
+        },
+        {
+            "label": "准确度等级：3等",
+            "value": 1
+        }
+    ],
+    "name": "准确度等级分布统计图"
+}

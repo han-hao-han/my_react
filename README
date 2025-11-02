@@ -1,0 +1,7 @@
+# 使用方式
+
+确保系统环境中已安装 `nodejs`，且 `npm` 工具正常。
+
+1. 安装依赖 `npm install`
+2. 运行 `npm run dev`
+3. 打开浏览器 http://localhost:5173 访问
